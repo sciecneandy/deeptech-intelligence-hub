@@ -1,0 +1,156 @@
+{
+  "sections": [
+    {
+      "kind": "main",
+      "title": "DeepTech 產業與創投情報週報",
+      "body": "2026/11/30｜研究追蹤期間：2026/11/23–11/29"
+    },
+    {
+      "kind": "main",
+      "title": "一、本週投資情報摘要",
+      "body": "**本週核心趨勢：AI 投資逐漸延伸至實體世界的控制、感測、通訊與科學研發。** 除了機器人基礎模型的大額募資，臨床階段生技公司的資產收購、衛星物聯網及鈉離子儲能，也值得納入 DeepTech 投資觀察。\n\nEmbo｜機器人世界模型\n\n**US$110M**\n\n種子輪募資\n\nRitzey｜精準藥物開發\n\n**US$112.5M**\n\nA 輪募資\n\nMyriota｜衛星物聯網\n\n**US$40M**\n\nC 輪首次交割約當金額\n\n歐洲量子科技基金提案\n\n**€50B**\n\n政策提案，非已完成募資\n\n本期依技術差異化、商業化潛力、資本市場訊號及投資 DD 參考價值排序。部分事件目前僅取得媒體報導，已明確區分證據等級，不將其視為完成原始資料驗證。"
+    },
+    {
+      "kind": "main",
+      "title": "二、本週十大 DeepTech 情報",
+      "body": "| 排序 | 公司／機構 | 技術領域 | 本週資本動態 | 證據來源 |\n|--------|--------|--------|--------|--------|\n| 1 | Embo | Physical AI | US$110M Seed | 公司、投資人 |\n| 2 | Ritzey Therapeutics | 精準製藥 | US$112.5M Series A | 公司公告 |\n| 3 | 歐盟 | 量子科技 | €50B 基金提案 | Reuters |\n| 4 | Myriota | 衛星 IoT | 約 US$40M Series C | WSJ |\n| 5 | Peak Energy | 鈉離子儲能 | US$24M 增資 | 媒體 |\n| 6 | Agon | 自主系統模擬驗證 | US$70M Series A | 媒體 |\n| 7 | Sanrise Thera | RNA 藥物 | US$55M Series B | 媒體 |\n| 8 | Atomqubic | 量子運算 | 逾 RMB 100M 天使輪 | 媒體 |\n| 9 | WearOptimo | 穿戴式生物感測 | A$7.75M | 媒體 |\n| 10 | Leash Biosciences | AI 藥物研發 | US$11M | 媒體 |\n\n本表為本週精選事件，非全球完整募資排名。不同幣別、政策基金及股權增資不直接加總。\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "01｜Embo：機器人的世界模型（World Model）",
+      "body": "(原始公告已核實)  2026/11/23｜美國\n\n**US$110M**\n\nSeed Round｜Andreessen Horowitz 領投\n\nEmbo 於 11 月 23 日正式宣布成立及募資，開發能理解物理環境、預測行動結果並控制機器人的 AI 基礎模型。\n\n### 技術原理\n\n目前許多機器人 AI 使用 VLA（Vision-Language-Action），將視覺及語言指令轉換成動作。世界模型則進一步學習環境如何隨行動而變化。\n\n概念架構比較，並非 Embo 已公開的完整產品架構；VLA 與世界模型也可以整合使用。\n\n生活類比：一般機器人可能像背熟食譜的廚師；具世界模型的機器人則希望能理解鍋子傾斜、液體流動及物體碰撞的後果，遇到陌生工具時也能調整行為。\n\n| DD 項目 | 分析 |\n|--------|--------|\n| 投資人 | a16z、Khosla Ventures、DST Global、NVentures 等 |\n| 潛在競品 | Physical Intelligence、Genesis AI、Skild AI |\n| 實證 | 已核實公司技術方向與募資公告 |\n| TRL | 未取得足夠產品驗證證據 |\n| 潛在商業模式 | 模型授權、機器人控制平台、OEM 整合 |\n| 商業化瓶頸 | 訓練成本、真實環境泛化、控制延遲、安全性 |\n| 客戶與營收 | 未核實 |\n\n**投資 DD 意涵：** US$110M 的種子輪代表資本市場對機器人智慧層的高度期待，但不代表其已證明產品市場契合度（PMF）。應要求團隊提供陌生場景成功率、人工介入率、跨硬體遷移能力及每小時運算成本。\n\n原始來源：[Embo 官方公告](https://embo.com/introducing-embo)｜[a16z 投資論述](https://a16z.com/announcement/investing-in-embo/)\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "02｜Ritzey Therapeutics：募資與收購同步進行",
+      "body": "(原始公告已核實)  2026/11/23｜美國\n\n**US$112.5M**\n\nSeries A｜Vida Ventures 領投\n\nRitzey Therapeutics 宣布成立，並完成對 Perha Pharmaceuticals SAS 的收購，取得 DYRK1A 抑制劑相關藥物資產。其中一項口服候選藥物已完成第一期臨床開發，預計進入第二期試驗。\n\n### 技術原理：調整細胞內的訊號開關\n\nDYRK1A 是一種蛋白激酶，參與細胞內多種訊號調控。抑制其活性可能影響胰臟 β 細胞功能及 Tau 蛋白磷酸化等生物過程。\n\n生活類比：細胞如同一座自動化工廠，激酶是控制不同產線運作的開關。當部分開關異常運作時，藥物試圖調整其活性，使工廠恢復正常功能。\n\n| DD 項目 | 分析 |\n|--------|--------|\n| 投資人 | Vida Ventures、EcoR1、Fidelity、Perceptive Advisors 等 |\n| 技術資產 | DYRK1A 抑制劑 |\n| 開發方向 | 代謝與神經疾病 |\n| 實證 | 公司公告候選藥物已完成 Phase 1 |\n| 臨床療效 | 尚不能由 Phase 1 完成推論 |\n| 收購金額 | 未核實 |\n| 潛在商業模式 | 藥物授權、共同開發、上市銷售 |\n| 競品 | 各適應症既有療法及其他疾病修飾型候選藥物 |\n\n**投資 DD 意涵：** 這是值得科研衍生新創研究的資產導向（Asset-centric）創業模式。公司不必從零建立全部研發能力，而是透過收購或授權取得已累積臨床證據的技術資產，再以專業管理團隊及資金推進開發。\n\n原始來源：[Ritzey 官方募資與收購公告](https://ritzeyinc.com/news/series-a-financing/)\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "03｜歐洲量子科技：€500 億基金提案",
+      "body": "2026/11/25｜歐盟｜政策資本訊號\n\n根據 Reuters 報導，歐盟執委會提出量子科技相關立法草案，包含目標規模 €500 億的科技股權基金構想，試圖強化歐洲量子科技產業競爭力。提案仍須經後續立法協商。\n\n### 歐洲量子新創的資本缺口\n\n### 量子新創私人融資比較\n\nReuters 報導引用數據｜前一年度｜十億歐元\n\n美國\n\n**€7.0B**\n\n歐洲\n\n**€1.1B**\n\n---\n\n依上述數據，美國私人融資規模約為歐洲的 6.4 倍。統計口徑尚未獨立核實。\n\n量子科技並不只有量子電腦，還包含量子通訊、量子感測及相關控制設備。\n\n| 領域 | 潛在商業化方向 | 主要 DD 問題 |\n|--------|--------|--------|\n| 量子運算 | 雲端運算、控制系統 | 糾錯、實際運算優勢 |\n| 量子通訊 | 安全通訊網路 | 距離、成本、互通性 |\n| 量子感測 | 精密量測、磁場感測 | 校準、穩定性、量產 |\n| 供應鏈 | 雷射、低溫、光學及控制模組 | 客戶集中、規格與認證 |\n\n**投資 DD 意涵：** 政府資金可能改善長週期技術的融資環境，但基金目標規模不等於實際撥款，更不代表所有量子技術均具備商業價值。台灣可優先關注精密光學、控制電子及量測設備等供應鏈機會。\n\n來源：[Reuters 原始報導](https://www.reuters.com/world/china/europe-plans-50-billion-sovereign-tech-equity-fund-boost-quantum-technology-2026-11-25/)。本次尚未取得歐盟草案全文，不將媒體報導視為已生效制度。\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "04｜Myriota：讓物聯網不再依賴地面基地台",
+      "body": "2026/11/24｜澳洲｜Series C\n\n**約 US$40M**\n\n本輪首次交割金額\n\nMyriota 利用低軌衛星提供低功耗物聯網通訊，應用於缺乏地面行動網路的農業、物流及工業環境。\n\nWSJ 報導指出，公司已有約 30 顆在軌衛星，服務涵蓋 57 個國家。本輪由 Main Sequence 及澳洲 National Reconstruction Fund 領投，Hostplus 與 Funds SA 亦參與。\n\n衛星 IoT 概念：將少量感測資料傳至衛星，再轉送至地面資料平台。\n\n生活類比：衛星 IoT 像是在偏遠地區設置可以直接向天空寄送簡訊的感測器，不必為每一座水塔或農場架設基地台。\n\n| DD 項目 | 分析 |\n|--------|--------|\n| 實證 | 媒體報導在軌衛星與服務覆蓋範圍 |\n| 競品 | Astrocast、Sateliot、Iridium |\n| 潛在商業模式 | 裝置連線費、資料服務訂閱 |\n| TRL | 有商業營運訊號，未取得正式分級證據 |\n| 商業化瓶頸 | 衛星部署成本、終端功耗、訊息延遲 |\n| 關鍵財務指標 | 每裝置收入、每則訊息成本、衛星資產利用率 |\n\n**DD 追問：** 客戶需要即時通訊，還是每天回傳數次資料即可？不同需求將直接影響衛星數量、服務成本與可行的商業模式。\n\n來源：[WSJ 原始報導](https://www.wsj.com/pro/venture-capital/australian-iot-startup-aims-to-help-bridge-the-gap-between-ai-and-the-real-world-83864d54)\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "05｜Peak Energy：鈉離子電池切入電網儲能",
+      "body": "2026/11/25｜美國｜Series B Extension\n\n本週媒體報導 Peak Energy 增加約 US$24M 股權融資，屬既有 B 輪延伸，不應將整輪歷史募資重新計入本週新增資金。\n\n### 為什麼鈉離子電池適合研究電網儲能？\n\n鈉離子電池與鋰離子電池皆透過離子在正負極之間移動完成充放電，但材料體系不同。\n\n| 比較面向 | 鈉離子電池 | LFP 磷酸鐵鋰 |\n|--------|--------|--------|\n| 原料 | 鈉資源豐富 | 需要鋰資源 |\n| 能量密度 | 一般較低 | 相對成熟 |\n| 供應鏈 | 尚在建立 | 已有規模化產業 |\n| 固定式儲能 | 具潛力 | 主流競爭方案 |\n| 成本 | 需量產驗證 | 已有市場價格基準 |\n\n生活類比：電動車需要把大量電能裝進有限重量與空間的行李箱；固定式儲能則像倉庫，只要成本、壽命與安全性合適，體積及重量未必是第一優先。\n\n競品包括 CATL、HiNa Battery，以及既有 LFP 儲能系統供應商。潛在商業模式為電網級儲能系統銷售與維運服務。\n\n**DD 追問：** 應比較系統層級 LCOS（均化儲能成本），而非僅比較電芯材料價格。實際循環壽命、往返效率、保固成本及本輪正式公告尚待核實。\n\n來源：[11/25 募資報導](https://techstartups.com/2026/11/25/startup-funding-news-today-november-25-2026-zipher-peak-energy-atomqubic-dante-security-more/)\n\n---"
+    },
+    {
+      "kind": "dd",
+      "title": "06｜Agon：自主系統的模擬驗證平台",
+      "body": "2026/11/23｜英國｜Series A\n\n媒體報導 Agon 募資 US$70M，由 Northzone 領投，另有既有 VC 與英國策略性資金參與。其技術方向為自主系統的虛擬測試及訓練環境。\n\n生活類比：就像飛行員先在飛行模擬器訓練，工程師也能在虛擬環境中評估自主設備的可靠度，減少高成本實地測試。\n\n潛在競品包括 Applied Intuition 等模擬驗證平台；商業模式可能為企業軟體授權及專案整合。\n\n**DD 追問：** 模擬環境中的測試結果能否預測真實世界表現？應查核模擬與實測的相關性、獨立驗證及正式客戶合約。正式 TRL、客戶收入及公司原始募資公告尚未核實。\n\n來源：[11/23 募資報導](https://techstartups.com/2026/11/23/startup-funding-news-today-november-23-2026-simplexity-robotics-acorda-agon-sanrise-thera-more/)\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "07｜Sanrise Thera：寡核苷酸藥物",
+      "body": "2026/11/23 報導｜中國｜Series B\n\n媒體報導 Sanrise Thera 完成 US$55M B 輪融資，投資人包括 Honghui Capital、Longpan Investment，資金用於推進寡核苷酸藥物研發。\n\n寡核苷酸藥物（Oligonucleotide Therapeutics）使用短鏈核酸，透過特定序列辨識及調控目標 RNA。\n\n生活類比：傳統藥物可能是在工廠中阻止某台機器運作；核酸藥物則試圖修改或攔截製造該機器的指令。\n\n競品參考包括 Ionis Pharmaceuticals、Alnylam Pharmaceuticals，但須依作用機制、遞送方式及適應症進一步區分。\n\n**DD 追問：** 核酸序列設計只是其中一部分，真正的商品化難題還包含組織遞送、脫靶效應、藥物穩定性及製造成本。個別候選藥物的臨床階段、專利及療效數據本次未核實。\n\n來源：[11/23 募資報導](https://techstartups.com/2026/11/23/startup-funding-news-today-november-23-2026-simplexity-robotics-acorda-agon-sanrise-thera-more/)\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "08｜Atomqubic：早期量子運算投資",
+      "body": "2026/11/25 報導｜中國｜Angel Round\n\n媒體報導 Atomqubic 獲得逾人民幣 1 億元天使輪融資，投資人包含 Legend Star 及 Shanghai Future Industry Fund。\n\n本次尚未取得足以確認其量子位元物理架構、控制方式及運算性能的原始技術文件，因此不將其直接歸類為超導、離子阱或中性原子技術。\n\n量子運算的共通商業化問題包括量子位元保真度、閘操作錯誤率、糾錯資源需求與控制系統成本。\n\n**DD 追問：** 首先確認其技術路線，再選擇同架構競品比較。不能僅以量子位元數量評估技術領先程度。商業模式、產品成熟度及客戶資料均待確認。\n\n來源：[11/25 募資報導](https://techstartups.com/2026/11/25/startup-funding-news-today-november-25-2026-zipher-peak-energy-atomqubic-dante-security-more/)\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "09｜WearOptimo：穿戴式生物感測",
+      "body": "2026/11/25 報導｜澳洲｜早期融資\n\n媒體報導 WearOptimo 獲得 A$7.75M 融資，投資方涉及 Synthesis Capital 與 HESTA 投資委託。\n\n穿戴式生物感測的商業價值，是將原本需要定期採樣的生理或生化資訊，轉換成更頻繁、甚至連續的監測資料。\n\n生活類比：從每隔一段時間查看一次水庫水位，變成安裝長時間監測的水位計。\n\n潛在競爭方向包括 Abbott、Dexcom 等連續生理監測產品，但不能在未確認待測分析物與預定用途前認定為直接競品。\n\n**DD 追問：** 感測器究竟量測何種生物標記？與臨床參考方法的一致性如何？佩戴期間的訊號漂移及校準頻率為何？本次未核實產品臨床試驗、上市許可與給付狀態。\n\n來源：[11/25 募資報導](https://techstartups.com/2026/11/25/startup-funding-news-today-november-25-2026-zipher-peak-energy-atomqubic-dante-security-more/)\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "10｜Leash Biosciences：AI 與藥物分子篩選",
+      "body": "2026/11/25 報導｜美國｜Seed\n\n媒體報導 Leash Biosciences 獲得 US$11M 融資，投資人包含 Innovation Endeavors 及 Insight Partners。\n\nAI 藥物研發平台試圖利用分子結構、蛋白質及實驗資料，預測哪些候選分子可能具有理想的結合能力或生物活性。\n\n生活類比：與其製造一百萬把鑰匙逐一試鎖，先利用模型預測哪些鑰匙最有機會打開目標鎖，再進行實驗。\n\n| 評估項目 | DD 重點 |\n|--------|--------|\n| 競品參考 | Recursion、Insilico Medicine、Isomorphic Labs |\n| 潛在商業模式 | 共同研發、平台授權、里程碑付款 |\n| 技術瓶頸 | 訓練資料品質、外部泛化、濕實驗驗證 |\n| 商業瓶頸 | 藥廠合作週期、資產權利分配 |\n| 實證 | 本次尚未取得原始實驗數據 |\n\n**DD 追問：** AI 是否真的提高有效分子的發現率，還是只加速產生大量尚未驗證的候選分子？\n\n來源：[11/25 募資報導](https://techstartups.com/2026/11/25/startup-funding-news-today-november-25-2026-zipher-peak-energy-atomqubic-dante-security-more/)\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "三、本週資本市場觀察",
+      "body": "### 精選美元股權融資事件\n\n單位：百萬美元｜僅列本期選定且以美元報導的金額\n\nMyriota 為約當美元金額；Peak Energy 為新增股權融資。部分數字尚未取得原始公告交叉驗證。\n\n### 三項值得持續研究的投資趨勢\n\n**趨勢 A：Physical AI 的競爭逐漸拆分為不同價值鏈。**\n\n不必每個科研團隊都開發完整機器人。若能解決控制、感測、校準或驗證中的關鍵瓶頸，同樣可能建立有價值的 B2B 商業模式。\n\n**趨勢 B：生技創業可以從技術資產出發，而非從單一教授研究成果出發。** Ritzey 的收購與募資案例，提供另一種科研成果商品化模式：由專業團隊整合技術資產、臨床證據及資金。\n\n**趨勢 C：深科技的資本投入與技術成熟度不能畫上等號。** 大額種子輪可能是為了建立尚未完成的研發基礎設施；政府基金也可能著重產業戰略，而非短期投資報酬。"
+    },
+    {
+      "kind": "dd",
+      "title": "四、投資 DD 實務：如何判斷技術新創的募資含金量？",
+      "body": "| 新創宣稱 | 不足以證明 | 應要求的證據 |\n|--------|--------|--------|\n| 獲得知名 VC 投資 | 技術已成熟 | 原始實驗、第三方測試 |\n| 完成大型募資 | 已有營收 | 客戶合約、付款紀錄 |\n| 完成 Phase 1 | 藥物有效 | 適應症對應的療效試驗 |\n| 已完成產品展示 | 可以規模化 | 重複測試、量產良率 |\n| 擁有大量專利 | 具排他性優勢 | 請求項、權利歸屬、法律狀態 |\n| 政府支持 | 已取得補助 | 正式核定及撥款條件 |\n| AI 模型性能優異 | 客戶願意付費 | 工作流程改善與成本效益 |\n\n### 本週可複用的投資查核表\n\n**DeepTech 募資事件 DD Checklist**  /8\n\n[複製查核表]"
+    },
+    {
+      "kind": "main",
+      "title": "八、本週綜合投資觀點",
+      "body": "| 研究方向 | 建議研究優先度 | 原因 |\n|--------|--------|--------|\n| Physical AI 控制與驗證 | 高 | 基礎模型與驗證工具均有資本投入訊號 |\n| 生技技術資產整合 | 高 | 可作為科研技轉與衍生新創的模式參考 |\n| 衛星 IoT | 中高 | 已有商業部署訊號，可研究單位經濟 |\n| 鈉離子電網儲能 | 中高 | 具材料與系統成本差異化潛力 |\n| 量子科技供應鏈 | 中高 | 政策資本支持，但須區分各技術成熟度 |\n| 穿戴式生化感測 | 持續追蹤 | 臨床驗證與支付路徑仍是關鍵 |\n\n本期最值得深入研究的是 **Embo 的世界模型技術，以及 Ritzey 的技術資產整合創業模式**。前者代表如何建立具有跨場景能力的技術平台，後者代表如何透過資產收購與專業團隊縮短科研成果商品化路徑。\n\n本週研究限制：十大事件中，Embo 與 Ritzey 已取得公司原始公告，其餘主要依據當期媒體報導，尚未全部完成原始公告、論文及專利交叉驗證。本期不填入缺乏證據的 TRL 數值，也不將募資事件直接認定為技術突破。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Physical AI",
+      "definition": "能感知並作用於實體環境的人工智慧"
+    },
+    {
+      "term": "World Model",
+      "definition": "學習環境狀態及其變化的模型"
+    },
+    {
+      "term": "VLA",
+      "definition": "視覺、語言與動作整合模型"
+    },
+    {
+      "term": "Sim-to-Real",
+      "definition": "將模擬環境中學習或驗證的能力轉移至真實環境"
+    },
+    {
+      "term": "DYRK1A",
+      "definition": "參與細胞訊號調控的蛋白激酶"
+    },
+    {
+      "term": "Oligonucleotide",
+      "definition": "由較短核苷酸序列構成的分子"
+    },
+    {
+      "term": "Satellite IoT",
+      "definition": "利用衛星連線的物聯網"
+    },
+    {
+      "term": "LCOS",
+      "definition": "均化儲能成本"
+    },
+    {
+      "term": "Asset-centric Biotech",
+      "definition": "以特定藥物或技術資產為核心的生技創業模式"
+    },
+    {
+      "term": "Series Extension",
+      "definition": "既有融資輪次的延伸募資"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Embo 官方公告",
+      "url": "https://embo.com/introducing-embo"
+    },
+    {
+      "title": "a16z 投資論述",
+      "url": "https://a16z.com/announcement/investing-in-embo/"
+    },
+    {
+      "title": "Ritzey 官方募資與收購公告",
+      "url": "https://ritzeyinc.com/news/series-a-financing/"
+    },
+    {
+      "title": "Reuters 原始報導",
+      "url": "https://www.reuters.com/world/china/europe-plans-50-billion-sovereign-tech-equity-fund-boost-quantum-technology-2026-11-25/"
+    },
+    {
+      "title": "WSJ 原始報導",
+      "url": "https://www.wsj.com/pro/venture-capital/australian-iot-startup-aims-to-help-bridge-the-gap-between-ai-and-the-real-world-83864d54"
+    },
+    {
+      "title": "11/25 募資報導",
+      "url": "https://techstartups.com/2026/11/25/startup-funding-news-today-november-25-2026-zipher-peak-energy-atomqubic-dante-security-more/"
+    },
+    {
+      "title": "11/23 募資報導",
+      "url": "https://techstartups.com/2026/11/23/startup-funding-news-today-november-23-2026-simplexity-robotics-acorda-agon-sanrise-thera-more/"
+    }
+  ]
+}
