@@ -1,0 +1,198 @@
+{
+  "sections": [
+    {
+      "kind": "dd",
+      "title": "DeepTech 技術深度學習與 DD 實務週刊",
+      "body": "2026 年 12 月 3 日｜本期情報觀察區間：11/26–12/02"
+    },
+    {
+      "kind": "dd",
+      "title": "本期專題：直接空氣碳捕捉（DAC）——從吸附材料、化工設備到負碳經濟的投資 DD",
+      "body": "本週選擇能源與新材料交叉領域的直接空氣碳捕捉（Direct Air Capture, DAC）作為研究主題，延續前三期機器人具身智慧、全固態電池及鑽石量子感測的技術學習，避免重複半導體專題。\n\n本期切入點是歐盟執委會於 **2026 年 12 月 2 日**公布的碳移除採購聯盟進展。這項消息的價值在於提供碳移除技術的需求端證據，而非證明碳捕捉技術已經突破成本瓶頸。\n\n---"
+    },
+    {
+      "kind": "technology",
+      "title": "P.1｜一頁式技術與投資摘要",
+      "body": "本週歐盟公布採購協議價值\n\n**€1.2 億以上**\n\n包含已簽署及規劃中的協議\n\n涉及碳移除量\n\n**39 萬噸以上**\n\n涵蓋多種碳移除技術\n\n支持碳移除專案\n\n**13 項**\n\n歐洲地區\n\nDAC 原料濃度（教學假設）\n\n**420 ppm**\n\n空氣中的 CO₂ 約 0.042%\n\n歐盟前三項數據來自 12 月 2 日官方公告，涵蓋不同永久碳移除技術，不是 DAC 單一產業的訂單金額。\n\n| 評估面向 | 本期研究結論 |\n|--------|--------|\n| 技術核心 | 從極低濃度空氣中選擇性捕捉 CO₂，再濃縮及永久封存 |\n| 核心材料 | 固態吸附劑、液態吸收劑、選擇性薄膜 |\n| 主要瓶頸 | 能耗、材料壽命、空氣處理量、設備利用率 |\n| 商業模式 | 碳移除服務、設備銷售、材料耗材、技術授權 |\n| 技術成熟度 | 已有商業設施運轉，但不同技術路徑成熟度差異大 |\n| 市場風險 | 碳移除價格、長期採購承諾、認證與交付能力 |\n| 台灣切入機會 | 吸附材料、功能性薄膜、化工設備、熱管理、模組製造 |\n| 投資優先查核 | 每噸淨碳移除成本，而非單純材料吸附量 |\n\n**核心投資觀點：DAC 最重要的技術競爭力不是能不能吸收 CO₂，而是能否以足夠低的能源、設備與材料成本，持續交付可驗證的淨碳移除量。**\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "P.2｜本週重大進展：碳移除市場開始形成需求端承諾",
+      "body": "### 2026/12/02｜歐盟碳移除企業採購聯盟\n\n歐盟執委會公布首波企業碳移除採購協議，涉及超過 1.2 億歐元、39 萬噸碳移除量及 13 項專案。\n\n[歐盟執委會官方公告｜2026/12/02](https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en?prefLang=de)\n\n### 必須區分的三種碳移除路徑\n\n**DACCS：直接空氣捕捉與封存**\n\n透過化學材料從空氣中捕捉 CO₂，再進行地質封存或礦化。\n\n---\n\n**BECCS：生質能源與碳捕捉封存**\n\n利用生物質吸收大氣碳的特性，在能源轉換過程中捕捉並封存 CO₂。\n\n---\n\n**Biochar：生物炭碳移除**\n\n將生物質透過熱裂解轉換成較穩定的固態碳。\n\n三者雖然都可能產生碳移除額度，但工程成本、土地需求、能源需求、碳封存方式及監測制度均不同。\n\n### 投資解讀\n\n| 已查證事實 | 不能直接推論的事項 |\n|--------|--------|\n| 歐盟公布採購協議 | 所有協議均已完成簽約 |\n| 有企業願意購買碳移除 | DAC 已達成本競爭力 |\n| 多項碳移除專案獲支持 | 所有專案均已完成建廠 |\n| 公布總金額與總移除量 | DAC 單一技術的實際成交單價 |\n| 存在市場需求訊號 | 新創公司已具備正向現金流 |\n\n本期未取得足以確認最近七天有重大 DAC 材料性能突破的原始論文。因此，以下技術研究採用已公開的基礎研究與產業案例，明確作為技術學習基準，不將其描述為本週新發表成果。\n\n---"
+    },
+    {
+      "kind": "technology",
+      "title": "P.3｜從零理解 DAC 技術原理",
+      "body": "### 3.1 為什麼從空氣中捕捉 CO₂ 特別困難？\n\n假設空氣中的 CO₂ 濃度為 420 ppm，代表每一百萬個氣體分子中，只有約 420 個是 CO₂。\n\n稀薄氣體分離概念示意，非實際比例。420 ppm 約相當於每 2,381 個氣體分子中有一個 CO₂ 分子。\n\n生活類比：如果要從一大袋混合米粒中挑出極少數黑米，即使有一種材料能精準黏住黑米，仍然需要處理大量其他米粒。\n\nDAC 就是這種低濃度分離問題。\n\n相較於工業煙道氣的碳捕捉，DAC 必須面對更低的 CO₂ 分壓，因而更重視材料選擇性、空氣流動阻力與再生能源消耗。\n\n### 3.2 DAC 系統架構\n\n環境空氣 → 風扇與接觸器 → 選擇性捕捉 → 材料再生與 CO₂ 釋放 → 純化壓縮 → 封存／礦化。\n\n循環式吸附／吸收 DACCS 系統簡化架構。不同技術的再生及封存流程有所差異。\n\n### 3.3 三種主要技術路徑\n\n**固態吸附（Solid Sorbent）**\n\n類似可以反覆使用的化學海綿，利用表面官能基捕捉 CO₂，再透過加熱或真空使其釋放。\n\n主要問題：吸附速率、材料老化、濕度影響、再生能耗。\n\n---\n\n**液態吸收（Liquid Solvent）**\n\n讓空氣與化學溶液接觸，將 CO₂ 轉換成其他化學物種，再透過再生程序回收。\n\n主要問題：溶液管理、腐蝕、再生設備與熱能需求。\n\n---\n\n**薄膜分離（Membrane Separation）**\n\n利用不同氣體穿過薄膜的速度差異進行分離，類似只允許特定分子較容易通過的濾網。\n\n主要問題：低分壓驅動力、選擇性、透過率及大面積製造。\n\n---"
+    },
+    {
+      "kind": "technology",
+      "title": "P.4｜關鍵工程參數：為什麼論文數據好，不代表可以量產？",
+      "body": "### 4.1 材料層級與設備層級的性能指標\n\n| 指標 | 常用單位 | DD 解讀 |\n|--------|--------|--------|\n| 吸附容量 | mmol/g | 每克材料可捕捉多少 CO₂ |\n| 工作容量 | mmol/g/cycle | 每次循環真正可回收的 CO₂ |\n| 吸附動力學 | min、s | 材料需要多久才能完成捕捉 |\n| 選擇性 | CO₂/N₂ | 能否有效區分目標與其他氣體 |\n| 再生能耗 | GJ/tCO₂ | 釋放 CO₂ 所需熱能 |\n| 電力消耗 | kWh/tCO₂ | 風扇、真空泵、壓縮等耗電 |\n| 壓降 | Pa | 空氣穿過設備的阻力 |\n| 循環壽命 | cycles | 材料可重複使用次數 |\n| 設備利用率 | % | 實際產量相對於設計能力 |\n| 淨碳移除成本 | USD/tCO₂ | 最終商業化競爭力 |\n\n其中最容易被科研團隊忽略的是**工作容量（Working Capacity）**。\n\n假設材料最大吸附容量為 3 mmol/g，但每次再生後仍殘留 2 mmol/g，真正可以循環利用的容量只有 1 mmol/g。\n\n因此，最大吸附量並不等於有效生產能力。\n\n### 4.2 空氣處理量互動試算"
+    },
+    {
+      "kind": "main",
+      "title": "DAC 空氣處理量與風扇耗能",
+      "body": "假設 25°C、1 atm、理想氣體；僅估算空氣輸送，不含再生及壓縮。\n\n環境 CO₂ 濃度**ppm**\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 350 to 600\n>\n> **Step:** 10\n\n單次通過捕捉效率**%**\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 10 to 100\n>\n> **Step:** 5\n\n目標捕捉量**噸**\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 1 to 10\n>\n> **Step:** 1\n\n氣體接觸器壓降**Pa**\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 50 to 500\n>\n> **Step:** 25\n\n風扇總效率**%**\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 30 to 90\n>\n> **Step:** 5\n\n---\n\n所需處理空氣體積\n\n**萬 m³**\n\n風扇耗電\n\n**kWh**\n\n每噸 CO₂ 風扇耗電\n\n**kWh/t**\n\n模型為工程教學推算，不代表實際 DAC 設備性能。\n\n在預設條件下，捕捉一噸 CO₂ 需要處理約 220 萬立方公尺的空氣。\n\n這也解釋了為什麼 DAC 新創公司的競爭力不能只建立在化學吸附材料上。風扇效率、接觸器幾何形狀、孔隙率與壓降，都可能影響最終的單位成本。\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "P.5｜研究進展與競爭者分析",
+      "body": "### 5.1 近期學術研究基準\n\n以下論文均早於本期七日情報區間，作為技術研究背景使用。\n\n**研究 A｜導電奈米多孔碳蜂巢結構**\n\nAdvanced Materials｜2026/11/14\n\n新加坡國立大學等研究人員發表導電多孔碳蜂巢結構研究，探索電熱式直接空氣捕捉。\n\n技術研究價值在於將吸附材料、氣體流道與電熱再生功能整合，值得進一步評估是否能降低熱傳損失及改善系統體積效率。本期尚未取得完整實驗數據，不能確認其量產成本或長期壽命。\n\n[原始論文 DOI](https://doi.org/10.1002/adma.75704)\n\n---\n\n**研究 B｜雙循環液態 DAC**\n\nEnvironmental Science &amp; Technology｜2026/11/17\n\n研究利用氫氧化鉀捕捉大氣 CO₂，再透過雙相吸收劑進行後續轉換與濃縮。其設計試圖改善傳統液態捕捉程序的再生與運輸問題。\n\n後續應驗證完整化學循環的物料平衡、溶劑損耗及實際能源消耗。\n\n[原始論文 DOI](https://doi.org/10.1021/acs.est.6c07913)\n\n---\n\n**研究 C｜高濕度環境下的 CO₂ 分離薄膜**\n\nAngewandte Chemie｜2026/06/23\n\n研究提出含氟混合薄膜材料，利用水分子與材料的交互作用改善氣體傳輸。\n\nCO₂ 透過係數\n\n**12,697 Barrer**\n\nCO₂/N₂ 選擇性\n\n**44.06**\n\n上述為論文於 65% 相對濕度條件下報告的數據，不能直接轉換為商業設備每噸碳捕捉成本。\n\n[原始論文 DOI](https://doi.org/10.1002/ange.9402364)\n\n### 5.2 產業競爭路徑\n\n| 公司／技術 | 主要路徑 | 競爭重點 |\n|--------|--------|--------|\n| Climeworks | 固態吸附 | 模組化、材料再生及場域運轉 |\n| Carbon Engineering | 液態吸收 | 大型化工設備及規模經濟 |\n| Heirloom | 礦物循環 | 礦物碳酸化速率及再生 |\n| Svante | 結構化吸附材料 | 吸附劑及接觸器製造 |\n| 新興薄膜研究團隊 | 膜分離 | 透過率、選擇性及低能耗 |\n\n除 Climeworks 外，本期未完成其他公司的最新商業運轉數據及原始技術文件查核，因此僅列為技術路徑比較，不提供未驗證的產能、成本或 TRL 排名。\n\n### 5.3 Climeworks Mammoth：設計產能與實際產量的差異\n\nClimeworks 於 2024 年 5 月宣布 Mammoth 設施開始運轉，其原始公告的設計捕捉能力最高為每年 36,000 噸 CO₂。這是設計能力，不是已實現的年度淨移除量。\n\n公司另一份營運更新提供以下數據：\n\n**Mammoth 上半年淨碳移除量**\n\n**5.67 倍**\n\n依公司公布數據計算\n\n2025 上半年**119 噸**\n\n2026 上半年**675 噸**\n\n資料為公司營運更新中的自述數據；本期未核實該更新文章的確切發布日期及第三方完整稽核資料。\n\n公司亦指出，兩個升級後的捕捉容器達到約 40–50% 的產能利用率，並宣稱每噸營運成本已有超過 50% 的改善。這些數據不能直接套用到全廠，也不能等同於完整資本成本已下降 50%。\n\n[Climeworks Mammoth 營運更新](https://climeworks.com/blog/mammoth-direct-air-capture-performance-update)\n\n這個案例非常適合用於科研新創 DD：**單一模組的性能達標、全廠產能達標、單位成本達標，是三個不同的驗證階段。**\n\n### 5.4 TRL 證據判讀\n\n| 技術／系統 | 已取得證據 | TRL 判讀 |\n|--------|--------|--------|\n| Mammoth 商業設施 | 已開始營運及公司產量報告 | 具商業運轉證據 |\n| 升級捕捉容器 | 公司公布場域運轉結果 | 具場域驗證證據 |\n| 導電多孔碳蜂巢 | 已發表學術論文 | 不足以指定確切 TRL |\n| 雙循環液態 DAC | 已發表學術論文 | 不足以指定確切 TRL |\n| 高濕度分離薄膜 | 材料性能實驗 | 不足以指定系統 TRL |\n\n本期不在缺乏完整測試環境、系統規模及驗證報告時，強行給予 TRL 數字。\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "P.6｜價值鏈、商業模式與台灣切入機會",
+      "body": "### 台灣科研新創的可能切入位置\n\n以下為產業能力與技術需求的分析，不代表已有特定台灣廠商取得相關訂單。\n\n| 切入領域 | 技術商品化方向 | 主要驗證門檻 |\n|--------|--------|--------|\n| 高分子材料 | 功能性吸附劑及薄膜 | 真實空氣環境性能 |\n| 多孔材料 | 蜂巢、纖維及多孔載體 | 壓降與機械壽命 |\n| 精密化工 | 吸附劑合成及表面改質 | 批次一致性及成本 |\n| 熱管理 | 低溫再生及廢熱利用 | 系統能源效率 |\n| 精密機械 | 氣體接觸器及模組 | 大面積製造及密封 |\n| 感測控制 | CO₂ 量測及智慧控制 | 校正、追溯及 MRV |\n\n對資本規模有限的科研衍生新創而言，從材料、耗材或核心零組件切入，可能比直接建立完整碳捕捉與封存設施更適合早期商業驗證。\n\n但前提是材料必須能夠整合進客戶的設備，而非僅在實驗室展示高吸附容量。\n\n---"
+    },
+    {
+      "kind": "dd",
+      "title": "P.7｜商業化財務模型：每噸淨碳移除成本",
+      "body": "DAC 的經濟模型必須同時考慮：\n\n\\[\nC_{\\mathrm{net}}=\n\\frac{C_{\\mathrm{CAPEX,annual}}+C_{\\mathrm{OPEX}}}\n{Q_{\\mathrm{net}}}\n\\]\n\n其中：\n\n\\[\nQ_{\\mathrm{net}}=Q_{\\mathrm{stored}}-E_{\\mathrm{lifecycle}}\n\\]\n\n生命週期排放應納入能源、材料製造、設備建造、運輸及封存等適用邊界。\n\n### DAC 單位經濟互動試算"
+    },
+    {
+      "kind": "main",
+      "title": "DAC 專案經濟模型",
+      "body": "幣別：美元。所有預設數據均為教學假設，非任何公司的實際財務資料。\n\n設備及建廠 CAPEX（USD）\n\n[Input value unavailable]\n\n年度設計捕捉能力（噸）\n\n[Input value unavailable]\n\n設備利用率**%**\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 10 to 100\n>\n> **Step:** 5\n\n年度資本成本攤提係數**%**\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 5 to 25\n>\n> **Step:** 1\n\n每噸毛捕捉量的營運成本（USD）\n\n[Input value unavailable]\n\n淨碳移除／毛捕捉比例**%**\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 30 to 100\n>\n> **Step:** 5\n\n每噸淨碳移除售價（USD）\n\n[Input value unavailable]\n\n---\n\n年度毛捕捉量\n\n**t**\n\n年度淨碳移除量\n\n**t**\n\n每噸淨移除成本\n\n**$**\n\n年度簡化經濟損益\n\n**$**\n\n---\n\n**設備利用率對每噸成本的影響**\n\n簡化模型假設營運成本隨毛捕捉量線性變化，未獨立處理固定維運費、稅務、融資結構、建廠期與碳權交付時間。\n\n這個模型可用來理解為什麼提高設備利用率、延長吸附劑壽命及增加淨移除比例，可能比單純提高材料最大吸附量更具商業價值。\n\n---"
+    },
+    {
+      "kind": "dd",
+      "title": "P.8｜投資 DD：Killer Experiments 與科研審查問題",
+      "body": "### 8.1 建議的關鍵驗證實驗\n\nKiller Experiment 的目的不是增加研究成果數量，而是用有限的時間與預算，驗證足以決定技術商品化成敗的核心假設。\n\n| 實驗 | 驗證方法 | 可排除的風險 |\n|--------|--------|--------|\n| 真實濃度測試 | 以約 400–450 ppm CO₂ 測試 | 高濃度實驗無法轉移至 DAC |\n| 濕度與溫度測試 | 多組環境條件交叉比較 | 材料只適用理想環境 |\n| 循環耐久性 | 記錄工作容量及衰退曲線 | 材料替換成本過高 |\n| 完整能源平衡 | 量測熱能、電能及壓縮耗能 | 只計算部分能耗 |\n| 模組放大 | 比較小試與較大接觸器 | 材料性能無法放大 |\n| 批次一致性 | 多批材料獨立製造與測試 | 量產良率不足 |\n| 淨碳移除驗證 | 建立完整生命週期邊界 | 捕捉量高但實際減碳低 |\n\n實際合格門檻應由目標客戶需求、競品數據及成本模型共同決定，不宜將任意實驗次數或性能數字設定為通用產業標準。\n\n### 8.2 智慧財產權與專利 DD\n\n本期未完成 DAC 相關專利家族、公開號及獨立請求項的原文查核，因此不提供未核實的專利號碼，也不出具 FTO 結論。\n\n建議將專利檢索拆解為材料、製程、設備與系統四個層級。\n\n| 專利層級 | 可能涉及的請求項議題 |\n|--------|--------|\n| 材料 | 化學組成、官能基、孔隙結構 |\n| 製程 | 合成方法、表面改質、材料固定 |\n| 設備 | 接觸器、蜂巢結構、流道設計 |\n| 系統 | 再生循環、熱回收、控制流程 |\n| 應用 | 特定氣體濃度及操作條件 |\n\n可使用 [Google Patents](https://patents.google.com/) 與 [Espacenet](https://worldwide.espacenet.com/) 搜尋 `direct air capture`、`structured sorbent`、`electrothermal regeneration` 等關鍵字，再逐件核對法律狀態及請求項。\n\n---"
+    },
+    {
+      "kind": "dd",
+      "title": "10. 可重複使用的 P.1–P.8 Pre-DD 建議架構",
+      "body": "以下為配合既有八頁式科研 DD 工作方法設計的 DAC 專題草稿，並非已讀取正式範本後產出的個案報告。\n\n| 頁次 | 建議分析主題 | 核心證據 |\n|--------|--------|--------|\n| P.1 | 計畫摘要與核心風險 | 技術主張、產品定位 |\n| P.2 | 市場痛點與應用情境 | 客戶需求、採購條件 |\n| P.3 | 技術原理與系統架構 | 論文、流程圖、材料組成 |\n| P.4 | 技術驗證與 TRL | 實驗條件、原始數據 |\n| P.5 | 競品與差異化 | 同條件性能比較 |\n| P.6 | 專利與技術移轉 | 專利家族、請求項、權利歸屬 |\n| P.7 | 商業模式與財務 | CAPEX、OPEX、客戶驗證 |\n| P.8 | 綜合意見與里程碑 | Killer Experiments、風險及追問 |\n\n### 10.1 證據矩陣範例\n\n| 團隊可能主張（假設） | 必須取得的證據 | 未取得時的判定 |\n|--------|--------|--------|\n| 吸附容量優於競品 | 相同濃度、溫濕度及測試方法 | 比較基準不足 |\n| 能源消耗降低 50% | 完整系統能源平衡 | 主張未核實 |\n| 材料可使用多年 | 循環耐久性及老化模型 | 壽命未核實 |\n| 具備量產能力 | 批次數據、製程及成本 | 量產證據不足 |\n| 已有客戶需求 | 訪談、測試或採購文件 | 商業需求待確認 |\n| 具專利保護 | 專利原文、權利狀態 | IP 範圍未核實 |\n\n---"
+    },
+    {
+      "kind": "dd",
+      "title": "11. 投資 DD 風險評估工具",
+      "body": "以下為通用評估工具，可在下一次材料或能源科研團隊會議中使用。初始狀態全部設為未評估，不代表任何特定案件的風險判定。"
+    },
+    {
+      "kind": "dd",
+      "title": "科研新創 Pre-DD 風險矩陣",
+      "body": "---\n\n會議補充紀錄及證據來源\n\n[Textarea placeholder: 填入實驗結果、文件頁碼、待確認問題等] (Current value unavailable.)\n\n[複製評估結果]\n\n紅燈代表有具體重大風險證據；黃燈代表已有明確待驗證問題；綠燈代表取得支持特定主張的證據。未取得資料時，應保留未評估，而不是直接判定紅燈。\n\n---"
+    },
+    {
+      "kind": "technology",
+      "title": "14. 本週五題技術測驗",
+      "body": "---"
+    },
+    {
+      "kind": "main",
+      "title": "15. 本期綜合投資結論",
+      "body": "DAC 是典型的跨領域 DeepTech 技術，結合材料科學、化學工程、機械設備、能源管理及碳市場制度。\n\n對科研創業投資而言，值得優先關注的是能夠解決明確系統瓶頸的核心零組件與材料，而不是僅憑全球減碳需求推導出龐大的潛在市場。\n\n特別值得記住的三個觀念：\n\n- **材料性能不等於系統性能：** 高吸附容量可能伴隨高再生能耗或高壓降。\n- **系統性能不等於商業性能：** 設計產能、實際產量與淨碳移除量必須分開。\n- **市場需求不等於獲利能力：** 碳移除採購承諾仍須經過建廠、運轉、認證與交付。\n\n這套分析方法也能延伸至儲能材料、氫能、工業氣體分離、水處理、功能性薄膜及其他化工科研新創案件。"
+    },
+    {
+      "kind": "main",
+      "title": "16. 原始研究來源",
+      "body": "| 日期 | 來源 |\n|--------|--------|\n| 2026/12/02 | [European Commission：碳移除採購聯盟](https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en?prefLang=de) |\n| 2026/11/17 | [ACS：雙循環 DAC 研究](https://doi.org/10.1021/acs.est.6c07913) |\n| 2026/11/14 | [Advanced Materials：導電多孔碳蜂巢](https://doi.org/10.1002/adma.75704) |\n| 2026/06/23 | [Angewandte Chemie：高濕度 CO₂ 分離薄膜](https://doi.org/10.1002/ange.9402364) |\n| 2024/05/08 | [Climeworks：Mammoth 啟用公告](https://climeworks.com/press-release/climeworks-switches-on-worlds-largest-direct-air-capture-plant-mammoth/) |\n| 日期待核實 | [Climeworks：Mammoth 性能及成本更新](https://climeworks.com/blog/mammoth-direct-air-capture-performance-update) |\n| 2024 年度資料 | [美國 NETL：碳捕捉研發技術彙編](https://netl.doe.gov/sites/default/files/2025-01/Carbon-Capture-Compendium-2024.pdf) |\n\n---"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "DAC",
+      "definition": "直接空氣碳捕捉"
+    },
+    {
+      "term": "DACCS",
+      "definition": "直接空氣碳捕捉與封存"
+    },
+    {
+      "term": "CDR",
+      "definition": "二氧化碳移除"
+    },
+    {
+      "term": "Sorbent",
+      "definition": "吸附或吸收 CO₂ 的材料"
+    },
+    {
+      "term": "Adsorption",
+      "definition": "吸附，分子附著於材料表面"
+    },
+    {
+      "term": "Absorption",
+      "definition": "吸收，分子進入材料體相"
+    },
+    {
+      "term": "Working Capacity",
+      "definition": "每次循環可有效利用的捕捉容量"
+    },
+    {
+      "term": "Regeneration",
+      "definition": "材料再生，恢復捕捉能力"
+    },
+    {
+      "term": "Pressure Drop",
+      "definition": "氣體流經設備所產生的壓力損失"
+    },
+    {
+      "term": "Barrer",
+      "definition": "氣體薄膜透過係數的常用單位"
+    },
+    {
+      "term": "Capacity Factor",
+      "definition": "實際產量相對於設計產能的比例"
+    },
+    {
+      "term": "MRV",
+      "definition": "監測、報告與驗證"
+    },
+    {
+      "term": "LCA",
+      "definition": "生命週期評估"
+    },
+    {
+      "term": "TEA",
+      "definition": "技術經濟分析"
+    },
+    {
+      "term": "Offtake Agreement",
+      "definition": "產品或服務的採購承諾協議"
+    },
+    {
+      "term": "FTO",
+      "definition": "自由實施分析"
+    }
+  ],
+  "sources": [
+    {
+      "title": "歐盟執委會官方公告｜2026/12/02",
+      "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en?prefLang=de"
+    },
+    {
+      "title": "原始論文 DOI",
+      "url": "https://doi.org/10.1002/adma.75704"
+    },
+    {
+      "title": "原始論文 DOI",
+      "url": "https://doi.org/10.1021/acs.est.6c07913"
+    },
+    {
+      "title": "原始論文 DOI",
+      "url": "https://doi.org/10.1002/ange.9402364"
+    },
+    {
+      "title": "Climeworks Mammoth 營運更新",
+      "url": "https://climeworks.com/blog/mammoth-direct-air-capture-performance-update"
+    },
+    {
+      "title": "Google Patents",
+      "url": "https://patents.google.com/"
+    },
+    {
+      "title": "Espacenet",
+      "url": "https://worldwide.espacenet.com/"
+    },
+    {
+      "title": "Climeworks：Mammoth 啟用公告",
+      "url": "https://climeworks.com/press-release/climeworks-switches-on-worlds-largest-direct-air-capture-plant-mammoth/"
+    },
+    {
+      "title": "美國 NETL：碳捕捉研發技術彙編",
+      "url": "https://netl.doe.gov/sites/default/files/2025-01/Carbon-Capture-Compendium-2024.pdf"
+    }
+  ]
+}
