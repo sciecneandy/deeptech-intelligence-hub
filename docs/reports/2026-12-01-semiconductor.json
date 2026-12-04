@@ -1,0 +1,178 @@
+{
+  "sections": [
+    {
+      "kind": "main",
+      "title": "半導體先進製程、產業競品與專利學習週刊",
+      "body": "2026/12/01｜研究期間：2026/11/24–11/30\n\n本週最值得深入研究的技術，是 **KIOXIA 第三代 XL-FLASH 低延遲快閃記憶體，以及其 CMOS 與記憶體陣列分離製造後接合的 CBA 技術**。\n\n這項技術同時涉及記憶體架構、晶圓接合、先進封裝及 AI 運算的資料存取瓶頸，具有跨領域的科研與投資研究價值。"
+    },
+    {
+      "kind": "main",
+      "title": "一、本週重點摘要",
+      "body": "XL-FLASH Gen 3\n\n**3 μs**\n\n原型平均讀取延遲\n\nKIOXIA 官方公告\n\nXL-FLASH Gen 3\n\n**+70%**\n\n相較第二代位元密度提升約 70%\n\nKIOXIA 官方公告\n\nIntel 18A\n\n**70%**\n\n媒體報導良率\n\n測試口徑尚待核實\n\nMicron\n\n**US$12.75B**\n\n媒體報導客戶預付款\n\n非已認列營收\n\n| 研究議題 | 本週變化 | 研究優先度 |\n|--------|--------|--------|\n| 低延遲 NAND | KIOXIA 公布 XL-FLASH Gen 3 原型 | 高 |\n| 晶圓接合 | CBA 支援記憶體密度提升 | 高 |\n| GAA／背面供電 | Intel 18A 良率改善訊號 | 高，待核實 |\n| DRAM／HBM | 長期供貨協議與產能承諾增加 | 高 |\n| 記憶體專利 | 美國 ITC 公告 DRAM 專利調查和解終止 | 中高 |\n| EUV／CFET／ALD／CMP | 本次未取得足夠當期重大新證據 | 持續追蹤 |\n\n---"
+    },
+    {
+      "kind": "technology",
+      "title": "二、本週技術專題：XL-FLASH 與下一代記憶體架構",
+      "body": "(已取得原廠公告)  2026/11/25\n\n**KIOXIA XL-FLASH Generation 3**\n\nKIOXIA 宣布將於 11 月 26 日東京 KIOXIA Forum 展示第三代 XL-FLASH 原型，平均讀取延遲達 3 微秒，位元密度較前一代提升約 70%。\n\n目前為原型技術公告，不等同已量產上市。"
+    },
+    {
+      "kind": "technology",
+      "title": "2.1 為什麼 AI 需要新的記憶體種類？",
+      "body": "目前 AI 運算的一項重要瓶頸是資料搬移。GPU 的運算速度很快，但如果模型權重、KV Cache 或其他資料無法及時送入運算單元，GPU 就必須等待。\n\n這稱為 Memory Wall（記憶體牆）。\n\n概念性記憶體階層，並非所有 AI 系統均採用此架構。\n\n以餐廳廚房作為類比：\n\n| 記憶體 | 生活類比 | 功能 |\n|--------|--------|--------|\n| SRAM | 廚師手上的食材 | 最快速取得 |\n| HBM | 廚師身旁的工作台 | 高頻寬供應資料 |\n| DRAM | 廚房內的冰箱 | 暫存大量工作資料 |\n| XL-FLASH | 廚房旁的快速補貨倉庫 | 填補速度與容量落差 |\n| NAND SSD | 大型中央倉庫 | 大容量、長期儲存 |\n\nXL-FLASH 並不是要全面取代 HBM，而是希望在 DRAM 與傳統 NAND 之間建立新的記憶體階層（Memory Tier）。"
+    },
+    {
+      "kind": "main",
+      "title": "2.2 三微秒究竟有多快？",
+      "body": "### 不同記憶體的典型存取延遲量級\n\n對數尺度示意｜不同測試條件不可直接視為產品 Benchmark\n\nXL-FLASH 數據來自本週原廠公告；其餘為一般工程量級示意，非同條件實測。\n\n假設一般 NAND 的讀取延遲為 50 μs，而 XL-FLASH 為 3 μs，在純粹讀取延遲的假設比較下：\n\n\\[\n\\frac{50}{3}\\approx16.7\n\\]\n\n約有 16.7 倍的延遲差異。\n\n但這不代表 AI 系統效能會提升 16.7 倍，因為實際效能還受到控制器、PCIe 或 CXL 介面、佇列深度、軟體架構及資料命中率影響。\n\n### 互動試算：記憶體延遲對系統效能的影響\n\n原始 NAND 讀取延遲  **μs**\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 20 to 100\n>\n> **Step:** 5\n\n原始系統耗時中，等待該記憶體的比例  **%**\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 5 to 95\n>\n> **Step:** 5\n\n---\n\n讀取延遲改善倍數\n\n**×**\n\n理論整體加速倍數\n\n**×**\n\n採 Amdahl's Law 簡化估算，假設其他系統耗時不變；不代表 KIOXIA 產品實測結果。\n\n**投資 DD 重點：** 元件性能優勢能否轉換成系統性能優勢，是評估半導體新創時最重要的問題之一。\n\n---"
+    },
+    {
+      "kind": "technology",
+      "title": "三、延伸技術學習：CBA 晶圓接合",
+      "body": "KIOXIA 第三代 XL-FLASH 採用 CBA（CMOS directly Bonded to Array）技術。原廠表示，此技術支援其位元密度提升，同時維持高性能。"
+    },
+    {
+      "kind": "main",
+      "title": "3.1 傳統 NAND 與 CBA 的差異",
+      "body": "NAND 記憶體主要包含兩種功能區域：負責儲存資料的記憶體陣列（Memory Array），以及負責讀取、寫入、解碼與控制的 CMOS 周邊電路（Peripheral Circuits）。\n\n兩者的最佳製程條件並不完全相同。CBA 的核心概念是分別製造，再透過晶圓接合整合。\n\n生活類比：與其將商場及停車場全部設置在同一樓層，不如分別設計商場與地下停車場，再以電梯連接。相同土地面積可以容納更多功能，而且兩個空間可以採用不同施工方式。"
+    },
+    {
+      "kind": "main",
+      "title": "3.2 CBA、CuA 與 Hybrid Bonding 的關係",
+      "body": "| 技術 | 核心概念 | 主要優勢 | 工程風險 |\n|--------|--------|--------|--------|\n| 傳統平面配置 | 陣列與周邊電路並排 | 製程相對直接 | 面積利用率 |\n| CuA | CMOS 位於記憶體陣列下方 | 提升面積利用率 | 製程整合與熱預算 |\n| CBA | CMOS 與陣列分開製造後接合 | 各自最佳化製程 | 接合良率、成本 |\n| Hybrid Bonding | 同時建立介電層與金屬接合 | 高密度互連 | 平坦度、污染、對位 |\n\n注意：CBA 是一種元件整合架構，Hybrid Bonding 是接合技術類別，兩者不是同一層級的競爭方案。"
+    },
+    {
+      "kind": "main",
+      "title": "3.3 對設備與材料供應鏈的影響",
+      "body": "通用晶圓接合製程價值鏈，非 KIOXIA 專有製程流程。\n\n| 設備／材料 | 代表性競爭者 | 關鍵工程參數 |\n|--------|--------|--------|\n| 蝕刻 | Lam Research、TEL | 深寬比、選擇比、側壁形貌 |\n| 薄膜沉積 | Applied Materials、ASM、TEL | 膜厚均勻性、覆蓋率 |\n| CMP | Applied Materials、Ebara | 平坦度、Dishing、Erosion |\n| 晶圓接合 | EV Group、SUSS | 對位精度、接合空洞 |\n| 檢測 | KLA、Onto Innovation | 缺陷檢出率、檢測速度 |\n| 清洗 | SCREEN、TEL | 顆粒殘留、表面污染 |\n\n以上為通用設備競爭版圖，**不是已確認的 KIOXIA Gen 3 設備採購名單**。\n\n台灣值得研究的切入點包含 CMP 耗材、晶圓清洗設備、精密對位、接合介面檢測及先進封裝量測。對科研新創而言，切入某一道關鍵製程通常比自行開發完整記憶體產品更具可行性。\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "四、Intel 18A：GAA 與背面供電的良率問題",
+      "body": "2026/11/30｜DIGITIMES 週報\n\nDIGITIMES 報導 Intel 18A 良率改善至約 70%，並持續推進 14A 技術路線。目前尚未取得足以確認該良率測試條件的原廠資料，因此列為競爭情報，而非已核實的量產良率。"
+    },
+    {
+      "kind": "technology",
+      "title": "4.1 Intel 18A 的兩項核心技術",
+      "body": "**RibbonFET**\n\nGAA 奈米片電晶體，閘極包覆通道，以改善電流控制。\n\n**PowerVia**\n\n背面供電技術，將部分電源傳輸網路移至晶圓背面。\n\nGAA 解決的是電晶體微縮後的通道控制問題；背面供電網路（BSPDN）則試圖減少電源線與訊號線在正面金屬互連層的競爭。\n\n兩者共同影響晶片的 PPA，即性能（Performance）、功耗（Power）及面積（Area）。"
+    },
+    {
+      "kind": "main",
+      "title": "4.2 為什麼不能只看 70% 良率？",
+      "body": "半導體良率與晶片面積、缺陷密度、測試標準及產品複雜度都有關係。\n\n以下以最簡化的 Poisson 良率模型說明：\n\n\\[\nY=e^{-D_0A}\n\\]\n\n其中 \\(D_0\\) 為缺陷密度，\\(A\\) 為晶粒面積。\n\n### 互動試算：晶粒面積與良率\n\n缺陷密度（個/cm²）\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 0.01 to 1\n>\n> **Step:** 0.01\n\n晶粒面積（mm²）\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 25 to 800\n>\n> **Step:** 25\n\n---\n\n理論無缺陷良率\n\n**%**\n\n橫軸為晶粒面積 mm²。模型僅供教學，不包含系統性缺陷、冗餘修復及參數良率。\n\n同一條產線製造小型測試晶片與大型 AI 晶片，可能得到完全不同的良率。\n\n因此，若科研團隊宣稱其製程良率達 90%，應進一步要求確認：\n\n- 晶粒面積與測試結構。\n- 晶圓數量及批次數量。\n- 良率是功能良率、參數良率，還是單一道製程良率。\n- 是否排除晶圓邊緣、重工品或異常批次。\n- 是否經過長期可靠度測試。\n\n在未取得上述條件前，不能將 Intel 18A 的媒體報導數字直接與台積電 N2 或三星 SF2 比較。\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "五、HBM 與 DRAM：產能正在成為競爭壁壘",
+      "body": "2026/11/30｜產業競爭情報\n\nDIGITIMES 本週彙整指出，Micron、Samsung 及 SK hynix 正透過多年期供貨協議、客戶預付款及產能承諾因應 AI 記憶體需求。\n\n報導提及 Micron 的客戶預付款達 US$12.75B，SK hynix 亦有大量未來產能受到合約承諾。本次尚未完成各公司原始財務文件的交叉驗證。"
+    },
+    {
+      "kind": "main",
+      "title": "5.1 HBM 為什麼比一般 DRAM 更難擴產？",
+      "body": "HBM 與 GPU 整合的簡化示意，實際產品堆疊層數與封裝架構各異。\n\nHBM 除了需要 DRAM 晶粒，還需要 TSV（矽穿孔）、晶圓薄化、晶粒堆疊、接合、熱管理與測試等製程。\n\n因此，增加 DRAM 晶圓投片量並不必然等於增加相同幅度的 HBM 出貨量。"
+    },
+    {
+      "kind": "main",
+      "title": "5.2 堆疊良率的乘數效應",
+      "body": "### HBM 堆疊良率概念試算\n\n堆疊晶粒數量\n\n- 8 層\n- 12 層\n- 16 層\nCurrent selection unavailable.\n\n單顆晶粒成功率  **%**\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 90 to 100\n>\n> **Step:** 0.1\n\n---\n\n假設所有晶粒均須成功的理論機率\n\n**%**\n\n假設獨立事件，未納入 Known Good Die 篩選、接合良率、冗餘修復及實際測試流程。不可視為商用 HBM 量產良率。\n\n這也是先進封裝檢測與 Known Good Die（KGD）技術的重要性持續提升的原因。若在堆疊前就能找出不良晶粒，可以減少高價值封裝成品報廢的風險。\n\n---"
+    },
+    {
+      "kind": "technology",
+      "title": "6.1 記憶體競爭版圖",
+      "body": "| 公司 | 技術方向 | 本週研究重點 |\n|--------|--------|--------|\n| KIOXIA | XL-FLASH、3D NAND、CBA | 新記憶體階層與接合架構 |\n| Samsung | DRAM、HBM、V-NAND | 產能、製程及垂直整合 |\n| SK hynix | HBM、DRAM、NAND | 高頻寬記憶體供貨能力 |\n| Micron | DRAM、HBM、NAND | 長期供貨協議與產能配置 |\n| Intel Foundry | GAA、BSPDN、EMIB | 先進邏輯製程良率與客戶驗證 |\n| TSMC | GAA、CoWoS、SoIC | 異質整合與量產能力 |\n\n上述為競爭與技術定位比較，不代表各公司本週均有新產品發表。"
+    },
+    {
+      "kind": "main",
+      "title": "6.2 美國 ITC：DRAM 專利調查因和解終止",
+      "body": "2026/11/24｜美國 Federal Register\n\n美國國際貿易委員會（USITC）公告，涉及特定 DRAM 元件及相關產品的 Section 337 調查，因雙方和解而終止。\n\n| 項目 | 已查核資訊 |\n|--------|--------|\n| 調查案號 | 337-TA-1523 |\n| 官方公告日期 | 2026/11/24 |\n| 案件類型 | DRAM 元件及相關產品 |\n| 調查狀態 | 因和解終止 |\n| 涉案專利公開號 | 本次尚未逐件核實 |\n| 授權金額及條件 | 未核實 |\n| 侵權實體判決 | 不可由和解終止推論 |\n\n### 對科研新創的意涵\n\n專利風險不只發生在最終晶片產品，也可能涉及製程方法、記憶體單元結構、接合介面及控制電路。\n\n| 技術 | 建議檢索的請求項議題 |\n|--------|--------|\n| CBA | 分離製造、晶圓接合結構與製程順序 |\n| GAA | 奈米片釋放、內側間隔層、閘極結構 |\n| BSPDN | 背面電源通孔、接點及供電網路 |\n| HBM | TSV、堆疊互連、測試與修復 |\n| CMP | 研磨液組成、選擇比、終點控制 |\n\n本表為後續專利檢索方向，並非本週已公開專利清單。本次未取得足夠當期專利原文及請求項證據，因此不填入未經查證的專利公開號，也不提供正式 FTO 結論。\n\n---"
+    },
+    {
+      "kind": "dd",
+      "title": "七、台灣半導體科研創業：投資 DD 實務",
+      "body": "若以早期科研衍生新創的資金規模與商品化能力評估，以下技術切入點值得優先研究。\n\n| 技術切入點 | 潛在客戶 | 主要驗證門檻 | 資本密集度概念 |\n|--------|--------|--------|--------|\n| 接合介面缺陷檢測 | 封裝廠、晶圓廠 | 檢出率、誤報率、速度 | 中 |\n| CMP 製程監控 | 設備商、晶圓廠 | 精度、重複性、產線整合 | 中 |\n| 蝕刻終點偵測 | 蝕刻設備商 | 訊號穩定性、製程適用性 | 中 |\n| HBM 熱管理材料 | 封裝廠、材料商 | 熱阻、可靠度、製程相容性 | 中高 |\n| 晶圓接合設備 | 晶圓廠、封裝廠 | 對位、良率、產能 | 高 |\n| 新型記憶體元件 | IDM、記憶體廠 | 耐久度、延遲、整合良率 | 極高 |\n\n上述資本密集度為相對性的分析判斷，並非已取得設備報價或實際投資額。"
+    },
+    {
+      "kind": "dd",
+      "title": "半導體設備新創 Pre-DD Checklist",
+      "body": "**半導體科研案件查核表**  /10\n\n[複製查核清單]"
+    },
+    {
+      "kind": "main",
+      "title": "設備商品化的核心：Cost of Ownership",
+      "body": "對半導體設備而言，技術性能優異只是第一關。晶圓廠更在意設備是否能降低整體製造成本。\n\n### 設備良率改善商業價值試算\n\n簡化情境｜幣別：美元\n\n每年處理晶圓數\n\n[Input value unavailable]\n\n每片晶圓在 100% 良率下的可回收價值\n\n[Input value unavailable]\n\n良率提升（百分點）\n\n> **Slider**\n>\n> Current value unavailable.\n>\n> **Range:** 0.1 to 5\n>\n> **Step:** 0.1\n\n設備購置成本\n\n[Input value unavailable]\n\n---\n\n理論年度新增價值\n\n**US$**\n\n簡化回收期\n\n未計入維運、耗材、折舊、停機、驗證成本及實際毛利。所有預設數值均為教學假設。\n\n科研團隊若能將「檢測精度提升」轉換成「每年可減少多少晶圓報廢成本」，其商業價值會更容易被晶圓廠與投資人理解。\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "十、本週學習測驗",
+      "body": "**半導體技術理解測驗**  已作答 /5\n\n[提交並查看解析] [重測]\n\n---"
+    },
+    {
+      "kind": "main",
+      "title": "十一、本週研究結論",
+      "body": "本週最值得持續研究的三個方向，是 CBA 晶圓接合架構、低延遲記憶體與 AI 系統整合，以及先進封裝的良率與缺陷檢測。\n\n其中，對台灣早期 DeepTech 科研團隊而言，**晶圓接合相關的檢測、量測、材料及製程控制技術**，比直接投入新型記憶體元件開發，更值得優先進行商品化可行性研究。\n\n這類技術有機會切入多個產品平台，而不必將全部商業價值綁定在單一記憶體架構上。但仍須確認客戶製程相容性、實際產線驗證、設備成本及競爭專利。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "CBA",
+      "definition": "CMOS directly Bonded to Array：控制電路與記憶體陣列分開製造後接合"
+    },
+    {
+      "term": "CuA",
+      "definition": "CMOS under Array：將控制電路配置於記憶體陣列下方"
+    },
+    {
+      "term": "GAA",
+      "definition": "Gate-All-Around：閘極包覆電晶體通道"
+    },
+    {
+      "term": "BSPDN",
+      "definition": "Backside Power Delivery Network：從晶圓背面建立供電網路"
+    },
+    {
+      "term": "HBM",
+      "definition": "High Bandwidth Memory：高頻寬堆疊式記憶體"
+    },
+    {
+      "term": "TSV",
+      "definition": "Through-Silicon Via：穿過矽晶片的垂直電性通道"
+    },
+    {
+      "term": "KGD",
+      "definition": "Known Good Die：已確認符合測試要求的晶粒"
+    },
+    {
+      "term": "CMP",
+      "definition": "Chemical Mechanical Planarization：以化學及機械作用平坦化晶圓"
+    },
+    {
+      "term": "Memory Wall",
+      "definition": "Memory Wall：運算速度受到記憶體存取限制"
+    },
+    {
+      "term": "CoO",
+      "definition": "Cost of Ownership：設備使用期間的整體持有成本"
+    },
+    {
+      "term": "Dishing",
+      "definition": "CMP 後金屬區域形成凹陷"
+    },
+    {
+      "term": "Overlay",
+      "definition": "不同圖層或接合結構間的對位精度"
+    }
+  ],
+  "sources": [
+    {
+      "title": "KIOXIA XL-FLASH Gen 3 官方公告",
+      "url": "https://europe.kioxia.com/content/dam/kioxia/en-europe/business/news/2026/asset/KIE_PR_20261125-1_EN.pdf"
+    },
+    {
+      "title": "DIGITIMES 產業週報",
+      "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html?dt_ref=topic"
+    },
+    {
+      "title": "USITC DRAM 調查公告",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23862.pdf"
+    }
+  ]
+}
