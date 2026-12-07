@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "id": "2026-12-07-venture",
+    "date": "2026-12-07",
+    "stream": "venture",
+    "title": "AI科研自動化、代理資安與硬科技量產：十大DeepTech情報",
+    "summary": "11/30–12/6公開事件：AI科研、推論、代理資安、光子量子、衛星、電池、鑄造與醫材；區分交易公告、公司主張與驗證缺口。",
+    "tags": [
+      "AI Agent",
+      "創投",
+      "量子",
+      "太空",
+      "電池",
+      "醫材",
+      "製造"
+    ]
+  },
+  "sections": [
+    {
+      "kind": "main",
+      "title": "本期十大事件",
+      "body": "查核期間：2026/11/30–12/6。依跨產業影響與商業化意義排序，非金額排名。所有數字為公開公告或明示的媒體報導，未取得正式TRL證據，不填數字。\n\n### 1. Discovery Loop｜12/2\n種子輪12億美元；Radical Ventures、Khosla Ventures領投，Alphabet等參與。以代理反覆提出假設、執行實驗、評估結果，如自動化研究助理。公司稱已運行逾5,000次改善迴圈、人均生產力至少10倍；未有獨立基準。相鄰競品Hiverge、Google研究工具；商模尚未公布。DD：固定算力預算下的盲測、實驗重現與IP歸屬。\n\n### 2. Baseten｜12/3\nG輪30億美元，Sands Capital與Altimeter領投，NVIDIA等參與；最高估值300億美元。推論平台如共享發電站，調度模型與算力。公司稱營收年化指標較上輪增三倍；絕對收入與毛利未核實。競品Modal、fal；按用量收費為可比較模式。DD：GPU利用率、每成功任務成本、客戶集中度。\n\n### 3. F5／Zenity｜12/3\n擬以約7億美元收購，另有留才股權，尚待交割。代理資安如門禁加行為稽核：即使有權限也要判斷行動是否符合目的。已有企業產品，整合效益未證實。相鄰競品Palo Alto Networks、Microsoft；企業資安授權模式。DD：誤攔率、跨工具覆蓋、續約與整合成本。\n\n### 4. Quandela｜12/1\n募資1.3億歐元，輪次原文未明示；ALC Capital、Firgun、Equans、Bpifrance、EIC Fund等參與。光子量子核心像可串接的積木；公司稱已交付五台量子電腦，容錯能力仍待證明。競品PsiQuantum、Xanadu；設備與雲端服務。DD：光子損耗、邏輯錯誤率、量產良率。\n\n### 5. Kepler｜11/30\nD輪4.3億美元，Georgian領投，加拿大基礎建設銀行等參與。光學衛星中繼如太空網路路由器；公司稱營收年增10倍，未公開絕對值。相鄰競品SpaceX、其他光學中繼網路；資料傳輸與運算服務。DD：可用率、延遲、每GB成本、發射與更新資本支出。\n\n### 6. LionVolt｜12/2\nA輪3,100萬歐元，Innovation Industries、TNO、BOM等支持。三維鋰金屬負極像立體停車場；公司稱能量密度最高提升100%，計畫2027年初供貨，非獨立驗證。競品Amprius、其他高能量電芯；電芯銷售。DD：Wh/kg、循環壽命、安全、量產良率及電池包實測。\n\n### 7. Rangeview｜12/2\nA輪4,300萬美元，Sequoia領投，Industrious參與。數位模具、機器人及製程資料整合如可重複設定的鑄造工廠。公司稱已有出貨及兩年產能訂單；未核實良率與合約。競品Howmet、傳統精密鑄造；零件製造收入。DD：缺陷率、客戶認證、產能利用與資本回收。\n\n### 8. Relief Cardiovascular｜12/2\nB輪6,200萬美元，EQT Life Sciences領投。植入式感測與閥門如帶感測器的調節閥，針對心衰竭鬱血；早期臨床結果由投資方描述，將進行可行性研究及準備關鍵試驗。競品CardioMEMS（監測型替代）、藥物治療；未來植入物銷售模式待核。DD：安全、再住院率、對照組、取證與給付。\n\n### 9. Hiverge｜12/3\n募資4,000萬美元，Plural領投、NVIDIA等參與；原文輪次未明示。多代理搜尋演算法如多組工程師同時試解；公司稱已與多產業企業合作，未公布合約及獨立績效。競品Discovery Loop、傳統最佳化工具；企業軟體服務模式待核。DD：與成熟求解器比較、運算成本、客戶資料隔離。\n\n### 10. Cenotian｜12/1\n媒體報導募資4,800萬美元、Plural領投，投資方文章確認投資方向；輪次及資金結構未核實。用工廠資料評估機器人導入風險，如設備專用信用評分。投資方指出系統整合商營運資金瓶頸；實際違約率未公布。替代為銀行、設備租賃與整合商自籌。DD：股權與融資額拆分、風險承擔、驗收與違約資料。"
+    },
+    {
+      "kind": "technology",
+      "title": "共同技術脈絡",
+      "body": "閉環AI把生成、執行、量測、修正連成迴圈；可驗證的評估函數才是關鍵。硬科技則須從單件性能跨越至良率、交付及客戶驗收。兩者均不能把募資視為技術成熟證據。"
+    },
+    {
+      "kind": "dd",
+      "title": "投資DD重點",
+      "body": "要求固定資源的對照試驗、獨立重現、實際付費與毛利；硬體另查批次良率、認證與資本支出。醫材區分臨床、上市與支付；併購區分宣布及交割。競品為分析選定的比較對象，不代表同等功能。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "TRL",
+      "definition": "技術成熟度；需以實際驗證環境與證據評估。"
+    },
+    {
+      "term": "閉環AI",
+      "definition": "以實驗結果回饋下一輪決策的自動化系統。"
+    },
+    {
+      "term": "推論",
+      "definition": "使用已訓練模型產出結果的運算過程。"
+    },
+    {
+      "term": "容錯量子運算",
+      "definition": "透過錯誤校正維持邏輯量子資訊的運算。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Discovery Loop｜12/2",
+      "url": "https://www.discoveryloop.com/blog/our-seed-round/"
+    },
+    {
+      "title": "Baseten｜12/3",
+      "url": "https://www.baseten.co/blog/announcing-our-series-g/"
+    },
+    {
+      "title": "F5／Zenity｜12/3",
+      "url": "https://investors.f5.com/news/news-details/2026/F5-to-Acquire-AI-Agent-Security-Leader-Zenity/default.aspx"
+    },
+    {
+      "title": "Quandela｜12/1",
+      "url": "https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/"
+    },
+    {
+      "title": "Kepler｜11/30",
+      "url": "https://kepler.space/kepler-raises-430m-usd-series-d-led-by-georgian-to-scale-real-time-space-infrastructure/"
+    },
+    {
+      "title": "LionVolt｜12/2",
+      "url": "https://lionvolt.com/news/lionvolt-raises-e31-million-to-power-europes-battery-independence/"
+    },
+    {
+      "title": "Rangeview｜12/2",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/02/3413922/0/en/rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-u-s-manufacturing-capacity.html"
+    },
+    {
+      "title": "Relief Cardiovascular｜12/2",
+      "url": "https://www.prnewswire.com/news-releases/eqt-life-sciences-leads-relief-cardiovasculars-oversubscribed-usd-62-million-series-b-financing-302955499.html"
+    },
+    {
+      "title": "Hiverge｜12/3",
+      "url": "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on"
+    },
+    {
+      "title": "Cenotian｜12/1",
+      "url": "https://www.pluralplatform.com/features/why-we-invested-in-cenotian"
+    },
+    {
+      "title": "Cenotian 金額媒體報導",
+      "url": "https://tollbit.forbes.com/sites/timkeary/2026/12/01/physical-ai-underwriting-platform-cenotian-raises-48-million"
+    }
+  ]
+}
