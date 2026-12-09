@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-09-policy",
+    "date": "2026-12-09",
+    "stream": "policy",
+    "title": "科研政策與醫療器材商業化：院方採購與付費證據",
+    "summary": "部分查核：核對既有 FITI 梯次；用採購、臨床和預算三類證據拆解醫療 AI 商業化。",
+    "tags": [
+      "FITI",
+      "醫療AI",
+      "科研補助",
+      "商業化DD"
+    ]
+  },
+  {
+    "id": "2026-12-08-semiconductor",
+    "date": "2026-12-08",
+    "stream": "semiconductor",
+    "title": "500 nm RDL、超大型封裝與下一代記憶體整合",
+    "summary": "從 300 mm 晶圓上的 500 nm RDL 臨界尺寸出發，區分架構、研究與量產證據。",
+    "tags": [
+      "RDL",
+      "CMP",
+      "先進封裝",
+      "HBM",
+      "IEDM"
+    ]
+  },
+  {
     "id": "2026-12-07-venture",
     "date": "2026-12-07",
     "stream": "venture",
