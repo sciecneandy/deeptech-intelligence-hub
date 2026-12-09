@@ -1,0 +1,65 @@
+{
+  "sections": [
+    {
+      "kind": "main",
+      "title": "本期重點",
+      "body": "2026/12/08｜研究期間：12/01–12/07。先進封裝的競爭不只在晶粒微縮，也在於互連密度、供電、熱管理及整體良率。本期以具公開工程證據的 RDL 為主，另分列架構說明、已發表研究和會議前瞻。"
+    },
+    {
+      "kind": "technology",
+      "title": "太陽控股 × imec：300 mm 晶圓上展示 500 nm RDL",
+      "body": "太陽控股 12/4 公告與 imec 共同研究：以 FPIM 系列負型感光絕緣材料及 i-line 微影，在 300 mm 晶圓形成最小臨界尺寸（CD）500 nm 的再佈線圖形。CD 是圖形尺寸，不等於中心間距（pitch），也不證明相同尺寸的多層佈線或商業量產。公告稱材料與商用顯影液、溶劑、研磨液及 CMP 相容，並描述導體電阻穩定；多層通孔與完整可靠性仍待驗證。\n\n半加成法（SAP）透過種子層及選區電鍍形成導線；鑲嵌法在介電層形成溝槽、填金屬並平坦化。後者的量產難題包括材料黏著、填銅、研磨及缺陷控制。"
+    },
+    {
+      "kind": "technology",
+      "title": "大型異質封裝：局部矽橋與垂直記憶體",
+      "body": "Intel 官方架構資料顯示，EMIB 以嵌入載板的局部矽橋連接晶粒，EMIB-T 在橋中加入 TSV；大封裝尺寸不等於製程線寬縮小或效能等比提升。本期不以媒體引述的面積、供應商驗證或量產進度當成經核實的出貨數據。\n\nimec 與 SK hynix 研究探討細間距 TSV 下的 HBM-on-GPU 資料存取設計。這是既有論文，不是本週新發表。垂直整合可縮短資料路徑，但須同時驗證熱阻、TSV 應力禁佈區、每位元能耗、測試策略及堆疊良率。"
+    },
+    {
+      "kind": "main",
+      "title": "IEDM 前瞻：把議程與量產證據分開",
+      "body": "imec 公開議程列有記憶體陣列與周邊電路分離（11-3）及無電容 IGZO 嵌入式 DRAM（37-3）。議程是研究線索，不是產品性能或商業良率的依據。後續閱讀應比對各自的製程條件、保持時間、功耗和可重複性。"
+    },
+    {
+      "kind": "dd",
+      "title": "供應鏈與投資查核",
+      "body": "要求全晶圓中心到邊緣的 CD 與電阻分佈、跨批次一致性、CMP 前後缺陷、多層導通孔電阻及濕熱／熱循環後的失效率。把工程片、客戶認證和量產規格分開。材料、研磨耗材、翹曲量測與接合介面檢測可分別找驗證點，不把價值鏈關聯當成訂單。專利部分尚未核實本期可列的新公開號；後續須區分公開、授權、有效請求項與司法管轄區。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "RDL",
+      "definition": "再佈線層：重新配置晶片及封裝的電氣連接。"
+    },
+    {
+      "term": "CD / pitch",
+      "definition": "臨界尺寸是圖形大小；pitch 是相鄰結構的中心間距。"
+    },
+    {
+      "term": "CMP",
+      "definition": "化學機械平坦化。"
+    },
+    {
+      "term": "TSV",
+      "definition": "穿過矽層的垂直導通孔。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "太陽控股 12/4 原始公告",
+      "url": "https://www.taiyo-hd.co.jp/en/news/news20261204000001/main/0/link/en20261204_01.pdf"
+    },
+    {
+      "title": "Intel Foundry 先進封裝架構",
+      "url": "https://www.intel.com/content/www/us/en/foundry/packaging.html"
+    },
+    {
+      "title": "IEEE 原始 HBM-on-GPU 論文",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11755048"
+    },
+    {
+      "title": "imec IEDM 官方議程",
+      "url": "https://www.imec-int.com/en/events/iedm"
+    }
+  ]
+}
