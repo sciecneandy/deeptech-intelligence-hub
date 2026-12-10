@@ -1,0 +1,68 @@
+{
+  "sections": [
+    {
+      "kind": "main",
+      "title": "鑽石量子感測：從 NV 中心到精密量測商業化",
+      "body": "2026/12/10 技術專題。氮空缺（NV）中心可在室溫下利用自旋與光學讀出量測磁場。早期研究已展示單自旋磁感測和奈米尺度成像，但實驗結果不是產品規格。本文整理既有公開文獻及通用查核方法，未核實最近七日企業動態、專利法律狀態或商用出貨。"
+    },
+    {
+      "kind": "technology",
+      "title": "如何從螢光讀出磁場",
+      "body": "鑽石晶格中的替位氮與相鄰空缺可構成 NV 中心。對負電荷態 NV⁻，可用綠光激發與初始化自旋，再掃描微波，以螢光強度下降定位共振（ODMR）。室溫零場分裂約 2.87 GHz；在磁場沿 NV 軸且可忽略應變等效應的近似下，共振偏移約為 ±28 GHz/T × 軸向磁場。這是理想模型，實際系統仍須處理溫漂、應變、磁場方向與校正。"
+    },
+    {
+      "kind": "technology",
+      "title": "用相同量測條件比較性能",
+      "body": "| 指標 | 要求的證據 |\n| --- | --- |\n| 磁場靈敏度 | 磁場雜訊頻譜、測試頻點、頻寬與屏蔽條件 |\n| 空間解析度與感測距離 | 標準樣品成像、封裝後探頭到樣品的實際距離 |\n| 量測速度與穩定性 | 頻率響應、單樣品耗時、長時間漂移 |\n| 訊號品質 | 原始 ODMR 線寬、對比度、光子計數與校正方式 |\n\nT/√Hz 是對應頻率與量測條件的雜訊指標。白雜訊主導時可透過平均改善，但低頻漂移不一定隨時間消失。單 NV 局部成像與集合式 NV 磁力計也不能直接以一個靈敏度數字排名。"
+    },
+    {
+      "kind": "dd",
+      "title": "把量子感測的優勢換成客戶驗收條件",
+      "body": "1. 先選定樣品、檢測距離與最小必要規格，與霍爾、TMR、OPM 或 SQUID 等合適基準在相同條件比較。\n2. 要求標準磁場校正、完整雜訊頻譜、封裝後距離測試、跨批次分布與合格率；用客戶場域的檢測時間、誤報率及每件成本決定是否有採購理由。\n3. 分開核算鑽石、光學、微波、機構、校正及維護成本。科研儀器、量測服務、OEM 模組及授權，應分別要求對應的付費驗證與交付證據。\n4. 專利檢索可按材料、元件、讀出、訊號處理與應用分層；未查有效請求項與產品特徵前，不作 FTO 結論。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "NV⁻",
+      "definition": "帶負電的氮空缺中心，由鑽石晶格中的替位氮及相鄰空缺構成。"
+    },
+    {
+      "term": "ODMR",
+      "definition": "光學偵測磁共振，以螢光變化辨識微波掃描下的自旋共振。"
+    },
+    {
+      "term": "感測距離（stand-off distance）",
+      "definition": "裝置中實際感測位置到待測物的距離；應以封裝後量測值比較。"
+    },
+    {
+      "term": "T/√Hz",
+      "definition": "磁場雜訊振幅譜密度的常見單位；比較時需標註頻率及量測條件。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Degen 等（2017），Quantum sensing",
+      "url": "https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.89.035002"
+    },
+    {
+      "title": "Rondin 等（2014），Magnetometry with nitrogen-vacancy defects in diamond",
+      "url": "https://doi.org/10.1088/0034-4885/77/5/056503"
+    },
+    {
+      "title": "Barry 等（2020），Sensitivity optimization for NV-diamond magnetometry",
+      "url": "https://doi.org/10.1103/RevModPhys.92.015004"
+    },
+    {
+      "title": "Maze 等（2008），Nanoscale magnetic sensing with an individual electronic spin in diamond",
+      "url": "https://www.nature.com/articles/nature07279"
+    },
+    {
+      "title": "Balasubramanian 等（2008），Nanoscale imaging magnetometry with diamond spins under ambient conditions",
+      "url": "https://www.nature.com/articles/nature07278"
+    },
+    {
+      "title": "Taylor 等（2008），High-sensitivity diamond magnetometer with nanoscale resolution",
+      "url": "https://www.nature.com/articles/nphys1075"
+    }
+  ]
+}
