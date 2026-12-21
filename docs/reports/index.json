@@ -1,5 +1,60 @@
 [
   {
+    "id": "2026-12-21-venture",
+    "date": "2026-12-21",
+    "stream": "venture",
+    "title": "實體AI、量子互連與技術授權：十大DeepTech創投情報",
+    "summary": "追蹤Physical Intelligence、QphoX、Airfield Bio及能源、農業、機器人等交易；區分公司主張、次級情報與商業化證據。",
+    "tags": [
+      "Physical AI",
+      "量子互連",
+      "創投",
+      "技術授權",
+      "能源"
+    ]
+  },
+  {
+    "id": "2026-12-17-dd",
+    "date": "2026-12-17",
+    "stream": "dd",
+    "title": "NV鑽石量子感測：原理、性能取捨與商業化DD",
+    "summary": "從ODMR與電子自旋解讀鑽石磁力計，區分理論雜訊、實驗實測及產品場域；保留競品、價值鏈與關鍵驗證實驗。",
+    "tags": [
+      "量子感測",
+      "NV中心",
+      "ODMR",
+      "技術DD"
+    ]
+  },
+  {
+    "id": "2026-12-16-policy",
+    "date": "2026-12-16",
+    "stream": "policy",
+    "title": "FITI徵件、健保149項特材異動與TFDA醫材制度監測",
+    "summary": "整理FITI與SBIR、臨床試驗須知、一證多廠及歐盟改革；以編碼、給付、支付與採購拆解醫材DD。",
+    "tags": [
+      "FITI",
+      "SBIR",
+      "TFDA",
+      "健保特材",
+      "醫材DD"
+    ]
+  },
+  {
+    "id": "2026-12-15-semiconductor",
+    "date": "2026-12-15",
+    "stream": "semiconductor",
+    "title": "High-NA EUV、A14與600 mm面板封裝：IEDM技術週刊",
+    "summary": "追蹤18 nm Pitch單次曝光、第二代GAA、HBM陣列分離與低溫CFET前置製程，保留研究及量產證據界線。",
+    "tags": [
+      "High-NA EUV",
+      "GAA",
+      "HBM",
+      "面板級封裝",
+      "IEDM"
+    ]
+  },
+  {
     "id": "2026-12-10-dd",
     "date": "2026-12-10",
     "stream": "dd",
