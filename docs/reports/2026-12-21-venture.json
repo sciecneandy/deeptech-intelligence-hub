@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-21-venture",
+  "date": "2026-12-21",
+  "stream": "venture",
+  "title": "實體AI、量子互連與技術授權：十大DeepTech創投情報",
+  "summary": "追蹤Physical Intelligence、QphoX、Airfield Bio及能源、農業、機器人等交易；區分公司主張、次級情報與商業化證據。",
+  "tags": [
+    "Physical AI",
+    "量子互連",
+    "創投",
+    "技術授權",
+    "能源"
+  ],
+  "sections": [
+    {
+      "kind": "main",
+      "title": "DeepTech產業與創投情報正文",
+      "body": "2026/12/21｜觀測期間12/14–12/20。\n主線為實體AI長時間自主、量子模組互連，以及學研透過授權與資本商品化。TU Delft衍生QphoX、京都大學衍生Rhinoflux、授權型Airfield Bio值得科研創業參考。\n\n## 一、十大事件摘要\n按技術、產業及商品化價值排序，非純募資排名。\n| 日期 | 公司 | 技術 | 公開金額 | DD關注 |\n| --- | --- | --- | --- | --- |\n| 12/16 | Physical Intelligence | 機器人基礎模型 | 逾US$1.5B | 高 |\n| 12/16 | QphoX | 量子光互連 | €25M | 高 |\n| 12/17 | Airfield Bio | 雙特異抗體 | US$285M | 高 |\n| 12/14 | Antares | 微核反應爐 | US$465M | 高 |\n| 12/16 | Rhinoflux | 無燃燒發電 | JPY2.9B | 高 |\n| 12/15 | Halter | 智慧畜牧衛星IoT | US$255M | 高 |\n| 12/18 | LionsBot | 自主清潔 | US$84.4M | 中高 |\n| 12/16 | All Purpose | 多Agent | 當輪未核 | 中高 |\n| 12/17 | Ellipsis Health | 醫療Agent | US$70M | 中高 |\n| 12/14 | Westmag | 致動器 | US$80M | 中高 |\n來源含企業、投資機構、Reuters、WSJ與情報平台；部分僅次級資料，以下標示。\n\n## 二、十大解析\n### 01｜Physical Intelligence：長時間自主\n美國，12/16。Reuters報導Pi 1新模型與逾15億美元融資，Avenir及Lux Capital領投，估值據報206億美元。\n傳統機器人像按固定食譜工作的廚師；基礎模型嘗試理解任務、辨環境、決動作、處理變化。圖示屬VLA概念而非Pi 1專有架構。\n公司自測由前代39秒至接近7分鐘，Reuters引超過10,000次、300種指令；非獨立標準化，時間10倍非所有成功率10倍。\n| 面向 | 內容 |\n| --- | --- |\n| TRL | 證據不足不判 |\n| 競品 | NVIDIA GR00T、Gemini Robotics、Skild AI |\n| 商模 | API、夥伴導入 |\n| 瓶頸 | 可靠、硬體泛化、延遲、安全 |\n| DD | 百次失敗、人介入、每小時成本 |\n競爭從做出動作轉向持續工作少救援，直接影響替代人力ROI。\n\n### 02｜QphoX：量子電腦高速網路\n荷蘭12/16，Series A €25M，TU Delft衍生；Wind Capital、Santander Climate Fund共同領投，imec.xpand、Quantonation、EIC Fund等參與。\n超導處理器用微波，遠距宜光纖，需微波光子轉光學光子。像翻譯，不只傳內容，還須保留量子態。\n| 面向 | 查核 |\n| --- | --- |\n| 客戶 | 公司稱數個場域安裝 |\n| 合作 | Bluefors；投資方提IBM、Rigetti使用案例 |\n| 跨QPU糾纏 | 仍目標，不當已成 |\n| TRL | 未核 |\n| 商模 | 互連元件、光控制 |\n| 替代 | Welinq、Qunnect等路線 |\nDD：端到端轉換效率、新增雜訊光子、保真、多通道低溫熱負載、安裝是否付費或免費研究。可從量子擴充關鍵元件切入，不必做整機。\n\n### 03｜Airfield Bio：授權型生技\n美國12/17，A輪US$285M。Mountainfield Venture Partners創建，RA Capital、Forbion共同領投，J&J企業創投參與。AB-6725取得Newsoara大中華區外獨家開發商用權。\n抗體像關開關的工具，雙特異針對兩標靶抑多疾病路徑，概念圖非分子結構。\n| 面向 | 內容 |\n| --- | --- |\n| 疾病 | COPD、氣喘 |\n| 標靶 | TSLP、IL-33 |\n| 臨床 | Phase 1中，擬COPD Phase 2b |\n| 結果 | 預計2027一期 |\n| 比較 | Dupixent、Nucala、TSLP或IL-33抑制劑 |\n| 商模 | 開發、區域授權、共同開發 |\n| 成熟 | 臨床階段，不用TRL替代 |\nAsset-centric Biotech可取較成熟資產再組臨床、法規、資本團隊；價值非只自有發明。募資非療效證據，尚無充分結果證雙標靶勝現療法。\n\n### 04｜Antares：微型核能\n美國12/14，次級資料。WSJ稱US$465M、估值40億美元，情報平台稱Paradigm領投；公司公告及輪次未核。\n縮小模組核設備，擬供偏遠、工業穩電。未取完整反應爐測試，TRL未核；比較Oklo、Radiant、eVinci；可能設備或長期供電。風險燃料、許可、建置、安全；DD實際發電、許可期、完整每度電成本。法規設施回收期長於一般軟體。\n\n### 05｜Rhinoflux：無燃燒碳資源發電\n日本12/16，京都大學衍生，HCL（Hydro Chemical Looping）利用含碳資源無傳統燃燒發電並處理CO₂。A輪首次交割JPY2.9B含先前J-KISS轉換，非全為新現金。\n| 面向 | 內容 |\n| --- | --- |\n| 投資人 | 公開情報含Beyond Next Ventures、京都大學相關 |\n| 進程 | 實驗室走場域 |\n| TRL | 工程不足不判 |\n| 比較 | 生質、化學循環燃燒、燃料電池、碳捕捉 |\n| 商模 | 設備、授權、能源 |\n| 風險 | 介質壽命、雜質、淨效率、成本 |\n無燃燒非零碳，須原料、耗能、捕捉率、CO₂處置建LCA；原功能示意非完整化工圖。\n\n### 06｜Halter：智慧項圈代圍欄\n紐西蘭／美國12/15，F輪US$255M，Blackbird領投、ICONIQ及DST Global加入，投後US$5.3B。公司稱累售250萬+項圈、近季生產100萬；生產非銷量。\n整合太陽能、定位、通訊、動物行為與AI，發展直接衛星項圈。硬體加持續軟服；比Nofence、Vence、Gallagher，付費與續約待查。壁壘可能場域資料、整合、轉換成本，非單一感測專利。\n\n### 07｜LionsBot：垂直清潔機器人\n新加坡12/18，B2 US$84.4M，Freudenberg投資。公司稱部署8,000+、40多國。只須特定環境穩定清潔導航避障，不需通用所有動作。\n| 面向 | 內容 |\n| --- | --- |\n| 比較 | Pudu、Gausium、Tennant |\n| 商模 | 設備、維護、耗材、可能租賃 |\n| 證據 | 公司部署數 |\n| TRL | 未判 |\n| 瓶頸 | 維修網、品質、利用率、競價 |\nDD：在役數？每台年毛利？海外經銷維護是否隨擴張暴增？\n\n### 08｜All Purpose：Agent管理層\n美國12/16，WSJ稱累計三輪US$180M、最新NEA領A、估值逾US$1B；當輪金額未核，據報未營收。模型獨立協作配置層連模型、Agent、記憶體、工具、OS，像工程師之上的專案管理。\n| 面向 | 內容 |\n| --- | --- |\n| 比較 | LangGraph、AutoGen、CrewAI |\n| 商模 | 企業協作，定價未核 |\n| 證據 | 據報IonQ測試 |\n| TRL | 未核 |\n| DD | 成功率、推論成本、權限、可替換 |\n串多少模型不是差異，須對單Agent量化效益。\n\n### 09｜Ellipsis Health：語音照護\n美國12/17，次級來源稱B輪US$70M、CVS Health Ventures及Salesforce共同領投。Sage支援溝通、追蹤、流程；比較Hippocratic AI、語音Agent、既有資訊系統；可能企業或照護量計費，合約未核。\nDD：人介入、錯分流、臨床安全、EHR整合成本、預算、付費。未取醫材許可、保險、療效官方證據，融資非監管或給付突破，TRL不判。\n\n### 10｜Westmag：致動器與無人機馬達\n美國12/14，情報平台列A輪US$80M、a16z及Lightspeed領投；企業公告、性能未取。致動器像肌肉關節，轉電為機械，影響承重、精度、速度、能耗、可靠。\n| 面向 | 待核 |\n| --- | --- |\n| 比較 | maxon、Harmonic Drive、整合致動器 |\n| 指標 | 扭矩功率密度、效率、背隙、壽命 |\n| 商模 | B2B零件 |\n| TRL | 未核 |\n| 量產 | 磁材、熱、精密、一致 |\n| DD | Design-in、驗證、成本、良率 |\n可作台灣機電素材，不能判定技術勝既有供應商。\n\n## 三、資本及商品化\n美元比較（百萬）：PI1,500+、Antares465、Airfield285、Halter255、LionsBot84.4、Westmag80、Ellipsis70。含次級，非市場統計；不混入QphoX、Rhinoflux不同幣別及All Purpose未核當輪。\n價值鏈：任務協作All Purpose／Ellipsis→智慧模型PI→機電Westmag→垂直LionsBot／Halter。分析層級非實際供應合作。台灣可切專用控制、機電、資料、垂直，毋須只追通用模型。\n| 模式 | 案例 | 價值 |\n| --- | --- | --- |\n| 大學衍生 | QphoX | 學術變產業元件 |\n| 工程衍生 | Rhinoflux | 實驗走場域 |\n| 授權創業 | Airfield | 資產加商品化團隊 |\n| 垂直場域 | Halter、LionsBot | 客需部署營運壁壘 |\n發明、經營、產業、資本可分工。\n\n## 四、投資DD：展示與證據\n原理（論文專利重現）→系統（整合性能）→場域（真環境穩定）→商業（付費ROI）→規模（產量客戶增加後成本毛利）。\nQphoX安裝證工程，不等於分散量子商業可行；Halter售量較接近規模，仍需毛利、續約、CAC。\n- 性能：條件、樣本、基準。\n- 驗證：自測、客測、獨立。\n- IP：歸屬、範圍、請求項。\n- 客戶：LOI、PoC、試用、採購、續約分開。\n- 量產：BOM、良率、產能、一致。\n- 商模：定價、毛利、CAC、ROI。\n- 資本：下階段里程碑缺口。\n- 退出：併購、授權、其他。\n\n## 七、綜合評估及限制\n優先深讀QphoX關鍵元件、Rhinoflux工程放大、Airfield授權與組織設計。核心是驗證節點、資本、客戶價值路徑。\n部分事件缺企業原始或獨立驗證；論文、專利深度未達完整DD。未核TRL保留。私人第五節未收錄；圖與互動改可讀文字，不另外生成新聞。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Physical AI",
+      "definition": "感知操作真實環境AI"
+    },
+    {
+      "term": "Task Horizon",
+      "definition": "自主持續任務時間"
+    },
+    {
+      "term": "Quantum Transducer",
+      "definition": "不同物理訊號間量子轉換"
+    },
+    {
+      "term": "Fidelity",
+      "definition": "量子態保留程度"
+    },
+    {
+      "term": "Bispecific Antibody",
+      "definition": "針對兩標靶抗體"
+    },
+    {
+      "term": "Asset-centric Biotech",
+      "definition": "圍特定資產建生技公司"
+    },
+    {
+      "term": "Microreactor",
+      "definition": "小規模模組核反應爐"
+    },
+    {
+      "term": "Actuator",
+      "definition": "能源轉機械運動"
+    },
+    {
+      "term": "Design-in",
+      "definition": "客戶產品設計驗證導入"
+    },
+    {
+      "term": "Unit Economics",
+      "definition": "單產品客戶收入成本利潤"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
+    },
+    {
+      "title": "QphoX",
+      "url": "https://qphox.eu/news/qphox-announces-25-million-series-a-to-connect-and-scale-quantum-computers"
+    },
+    {
+      "title": "GSV",
+      "url": "https://www.gsv.vc/blog/qphox-raises-usd29-million-series-a-round/"
+    },
+    {
+      "title": "Airfield",
+      "url": "https://www.airfieldbio.com/press-release/airfield-bio-launches-with-285-million-series-a/"
+    },
+    {
+      "title": "Forbion",
+      "url": "https://forbion.com/no/news-insights/news/forbion-co-leads-285-million-series-a-in-airfield-bio-to-advance-novel-best-in-class-biologic-therapies-in-immunology-inflammation/"
+    },
+    {
+      "title": "WSJ Antares",
+      "url": "https://www.wsj.com/pro/venture-capital/how-an-investment-idea-put-this-vc-back-in-founder-mode-4cf49f80"
+    },
+    {
+      "title": "Rhinoflux公司稿",
+      "url": "https://www.einpresswire.com/article/962487107/rhinoflux-raises-jpy-2-9-billion-in-oversubscribed-series-a-first-close-to-move-combustion-free-power-from-lab-to-field"
+    },
+    {
+      "title": "Halter",
+      "url": "https://www.halterhq.com/en-us/news/halter-raises-series-f"
+    },
+    {
+      "title": "LionsBot",
+      "url": "https://www.lionsbot.com/us/news/series-b2-freudenberg-2026"
+    },
+    {
+      "title": "WSJ All Purpose",
+      "url": "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834"
+    },
+    {
+      "title": "TechStartups次級彙整",
+      "url": "https://techstartups.com/2026/12/18/startup-funding-news-today-december-18-2026-airfield-bio-ellipsis-health-vertical-more/"
+    },
+    {
+      "title": "Genztech次級彙整",
+      "url": "https://genztech.blog/funding-tracker/2026-12/"
+    }
+  ]
+}
