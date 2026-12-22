@@ -1,0 +1,118 @@
+{
+  "metadata": {
+    "id": "2026-12-22-semiconductor",
+    "date": "2026-12-22",
+    "stream": "semiconductor",
+    "title": "GaN混合鍵合、3D NAND高壓電晶體與面板封裝：IEDM後續技術週刊",
+    "summary": "聚焦GaN異質整合、NAND周邊電路、聯電面板級封裝及美光HBM產能，區分工程展示與量產證據。",
+    "tags": [
+      "GaN",
+      "Hybrid Bonding",
+      "3D NAND",
+      "FOPLP",
+      "HBM",
+      "IEDM"
+    ]
+  },
+  "sections": [
+    {
+      "kind": "main",
+      "title": "本週摘要｜12月15–21日",
+      "body": "四項精選：12/15 CEA-Leti與ST公布GaN射頻元件混合鍵合；12/16 imec公布3D NAND高壓FinFET；12/16 聯電與Silicon Box公布面板級異質整合；12/17 美光公布美國HBM封裝投資。上期已涵蓋18 nm pitch High-NA EUV與A14，本期不重複。研究機構及公司公布的實測與計畫不等於獨立驗證或量產。"
+    },
+    {
+      "kind": "technology",
+      "title": "01｜GaN射頻元件與300 mm矽晶圓混合鍵合",
+      "body": "CEA-Leti與ST於12/15發布IEDM研究，將GaN元件逐顆接合到55 nm BiCMOS晶圓。公布28 GHz下4.69 W/mm輸出功率密度，互連面積約為銅柱方案的1/12。這是元件級展示，不是整機效率或量產良率。類比：將高功率引擎與精密控制器裝在同一底座，縮短連線。混合鍵合利用介電層與金屬接點直接接合，需CMP平坦化、表面清潔、對位與熱預算控制。競爭路線包括單片GaN、倒裝銅柱與其他異質整合。DD：PAE、增益、熱阻、接合空洞、跨批次良率及可靠性；設備成本與節省面積需共同評估。"
+    },
+    {
+      "kind": "technology",
+      "title": "02｜3D NAND的高壓周邊FinFET",
+      "body": "imec 12/16公布關態崩潰電壓超過30 V的FinFET，並探索垂直堆疊IGZO元件。NAND寫入與抹除需高壓控制，周邊電路若不能縮小，記憶體陣列堆疊的密度收益會被抵銷。類比：倉庫貨架增加樓層，控制升降機的機房也必須縮小。FinFET以立體鰭片增加有效通道寬度，IGZO則有低溫後段整合潛力。DD：崩潰電壓不等於長期操作電壓；需取得漏電、導通電流、TDDB、熱預算、變異及實際陣列整合資料。"
+    },
+    {
+      "kind": "technology",
+      "title": "03｜聯電與Silicon Box面板級封裝",
+      "body": "12/16雙方宣布完成面板RDL中介層、矽橋及深溝槽電容整合展示。RDL像城市道路，矽橋像局部高速公路，DTC像靠近用電端的蓄水池，可支援瞬時供電。相較整片矽中介層，局部矽橋搭配面板RDL可能降低大面積矽使用，但面板翹曲、曝光均勻性、線路缺陷及組裝良率仍需驗證。公司所述既有SiPlet-F出貨不等於新SiPlet-L方案出貨。競品比較：CoWoS-S/L、Intel EMIB、其他FOPLP；不可假定同等頻寬或成本。DD：線寬線距、橋接pitch、PDN阻抗、面板有效利用率、良品成本、客戶認證。"
+    },
+    {
+      "kind": "main",
+      "title": "04｜美光HBM封裝擴產",
+      "body": "12/17美光宣布紐約Marcy投資250億美元，預計2031年開始生產；2028年先利用Wolfspeed既有無塵室建立研發及小量試產能力。這是資本支出計畫而非現有產能。HBM將DRAM垂直堆疊，以TSV及接合互連提高頻寬。與SK hynix、Samsung競爭的核心包括堆疊良率、散熱、測試與客戶認證。DD：設備交期、產能爬坡、每良品成本、熱循環可靠性、客戶長約及資本支出分期。"
+    },
+    {
+      "kind": "dd",
+      "title": "競品、專利與台灣供應鏈",
+      "body": "本期未取得可核實的新公開專利號及請求項全文，不填寫推測號碼。建議檢索範圍：GaN die-to-wafer鍵合界面、NAND高壓FinFET場區設計、矽橋與DTC整合。非正式FTO意見。台灣供應鏈可觀察CMP材料、表面活化、精密對位、RDL曝光與電鍍、翹曲量測、電性與熱測試。上述為技術需求分析，不代表已取得訂單。Killer experiment：以相同規格及批量比較替代方案的良品成本、可靠性及吞吐量。"
+    },
+    {
+      "kind": "dd",
+      "title": "五題測驗與答案",
+      "body": "1. GaN混合鍵合面積縮小12倍是否代表整機縮小12倍？否，僅互連面積。2. 30 V崩潰電壓是否等於工作電壓？否。3. DTC用途？近端供電去耦。4. 面板更大是否必然更便宜？否，須考慮良率與設備成本。5. 2031年規劃產能是否為現有產能？否。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Hybrid Bonding",
+      "definition": "介電層與金屬直接接合"
+    },
+    {
+      "term": "FinFET",
+      "definition": "立體鰭式場效電晶體"
+    },
+    {
+      "term": "IGZO",
+      "definition": "銦鎵鋅氧化物半導體"
+    },
+    {
+      "term": "DTC",
+      "definition": "深溝槽電容"
+    },
+    {
+      "term": "RDL",
+      "definition": "重布線層"
+    },
+    {
+      "term": "HBM",
+      "definition": "高頻寬記憶體"
+    },
+    {
+      "term": "TDDB",
+      "definition": "時間依賴介電崩潰"
+    },
+    {
+      "term": "PAE",
+      "definition": "功率附加效率"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CEA-Leti 12/15",
+      "url": "https://www.leti-cea.com/cea-tech/leti/english/Pages/What%27s-On/Press%20release/PR_HybridBondingST.aspx"
+    },
+    {
+      "title": "imec 12/16",
+      "url": "https://www.imec-int.com/en/press/imec-demonstrates-advanced-high-voltage-devices-3d-nand-flash-periphery-meet-rising-data"
+    },
+    {
+      "title": "UMC 12/16",
+      "url": "https://www.umc.com/en/News/press_release/Content/technology_related/20261216"
+    },
+    {
+      "title": "Silicon Box 12/16",
+      "url": "https://www.silicon-box.com/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution-for-ai-chip-integration"
+    },
+    {
+      "title": "Micron 12/17",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx"
+    },
+    {
+      "title": "IEEE IEDM 2026 program",
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf"
+    },
+    {
+      "title": "Semiconductor Engineering 12/18",
+      "url": "https://semiengineering.com/chip-industry-week-in-review-168/"
+    }
+  ]
+}
