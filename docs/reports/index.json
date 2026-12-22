@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-22-semiconductor",
+    "date": "2026-12-22",
+    "stream": "semiconductor",
+    "title": "GaN混合鍵合、3D NAND高壓電晶體與面板封裝：IEDM後續技術週刊",
+    "summary": "聚焦GaN異質整合、NAND周邊電路、聯電面板級封裝及美光HBM產能，區分工程展示與量產證據。",
+    "tags": [
+      "GaN",
+      "Hybrid Bonding",
+      "3D NAND",
+      "FOPLP",
+      "HBM",
+      "IEDM"
+    ]
+  },
+  {
     "id": "2026-12-21-venture",
     "date": "2026-12-21",
     "stream": "venture",
