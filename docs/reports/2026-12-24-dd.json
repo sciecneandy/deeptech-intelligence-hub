@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "id": "2026-12-24-dd",
+    "date": "2026-12-24",
+    "stream": "dd",
+    "title": "固態電池的量產真相：從材料界面到模組能量密度",
+    "summary": "以12月17日CATL專利報導與近期學術研究拆解固態電池的壓力、界面、良率與模組成本，區分專利、樣品及量產證據。",
+    "tags": [
+      "固態電池",
+      "硫化物",
+      "界面工程",
+      "量產",
+      "Pre-DD"
+    ]
+  },
+  "sections": [
+    {
+      "kind": "main",
+      "title": "本週情報與證據界線",
+      "body": "12月17日 electrive 報導 CATL 多件專利申請，涉及顆粒接觸、參考電極與膜材強化；部分公開日期為12月15日，屬觀測期前。12月18日 Yicai 報導中國啟動固態電池安全標準研議，尚非正式生效規範。12月21日 SMM 年度回顧指出各國試產與材料供應進展，不能當成已實現產能。未取得專利原文及標準草案，均保留次級來源限制。與11月19日低壓循環專題不同，本期聚焦模組質量與製造經濟性。"
+    },
+    {
+      "kind": "technology",
+      "title": "原理、架構與工程參數",
+      "body": "放電時鋰離子經電解質由負極往正極移動，電子經外部負載流動。固態電解質像只允許鋰離子通過的橋梁；固體間的接觸不像液體可自行填滿空隙。硫化物易壓實但須控制水分與界面反應；氧化物較硬，薄膜缺陷及接合是挑戰；聚合物具柔性但室溫傳導及耐壓需驗證。系統由正極複合層、固態電解質、負極、集流體、封裝、壓力管理、BMS與熱管理組成。關鍵指標：Wh/kg、Wh/L、面容量 mAh/cm²、離子電導率 S/cm、界面阻抗、循環與日曆壽命、操作溫度、堆疊壓力、良率。2026-12-03 Communications Chemistry 模型顯示20顆軟包模組在100 MPa下重量及體積能量密度可能分別下降47%及58%；這是特定模型而非產品實測。2024 Nature Energy 跨實驗室研究揭示組裝及壓力差異，故需統一測試條件。假設400 Wh/kg電芯、電芯10 kg、其他結構2 kg，模組為333 Wh/kg；若額外壓力件2 kg則286 Wh/kg。"
+    },
+    {
+      "kind": "main",
+      "title": "競品、IP與商業化",
+      "body": "QuantumScape 官方FAQ明示QSE-5正極含液態電解質，不應與全固態Osprey混稱。Osprey 11月11日公司公布低壓循環數據，屬公司主張；SEC季度報告仍列製程一致性、吞吐量及成本風險。CATL的20 Ah樣品及2027試產為媒體轉述，非量產驗收。CN123278647A（參考電極）、CN123278503A（強化電解質膜）為媒體列示公開號，未核對原文及法律狀態，不構成FTO。競爭路線另包括Toyota/Idemitsu硫化物供應、Solid Power材料、ProLogium陶瓷相關路線；本期未核實其最新量產規格，不做數值排名。價值鏈：鋰鹽及活性材料→電解質→混料成膜→電芯→模組→終端。商模可為材料供應、設備、技術授權或電芯銷售；高價值低重量應用可先驗證，但仍需客戶規格與付費證據。運輸UN38.3及適用IEC/車用標準需依產品市場核對，固態不等於不燃或免測。"
+    },
+    {
+      "kind": "dd",
+      "title": "可複用Pre-DD與關鍵實驗",
+      "body": "P1產品及客戶；P2材料與機理；P3完整電芯測試及TRL證據；P4競品同條件比較；P5專利權屬與請求項；P6製程、良率、CAPEX及每良品成本；P7客戶驗收、價格與財務；P8里程碑及風險。要求相同面容量、溫度、倍率、放電深度及壓力下的多批次全電芯循環，報告失效樣品而非只挑最佳值；再以完整模組質量、體積與安全測試驗證優勢。紅燈：無全電芯證據或未揭露壓力；黃燈：單批樣品、未完成客戶驗收；綠燈：跨批次及客戶條件下達成預定規格（不代表無風險）。財務須納入材料、報廢、乾燥環境、設備折舊及驗證成本。TRL無充分證據不填。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "ASSB",
+      "definition": "全固態電池"
+    },
+    {
+      "term": "Stack pressure",
+      "definition": "維持電芯層間接觸的壓力"
+    },
+    {
+      "term": "Areal capacity",
+      "definition": "每單位電極面積可儲存的電量"
+    },
+    {
+      "term": "C-rate",
+      "definition": "相對額定容量的充放電速率"
+    },
+    {
+      "term": "BMS",
+      "definition": "電池管理系統"
+    },
+    {
+      "term": "FTO",
+      "definition": "自由實施分析"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CATL專利報導 2026-12-17",
+      "url": "https://www.electrive.com/2026/12/17/catl-advances-solid-state-battery-development-with-seven-patent-applications/"
+    },
+    {
+      "title": "安全標準研議報導 2026-12-18",
+      "url": "https://www.yicaiglobal.com/news/china-starts-drafting-solidstate-batteries-battery-packs-safety-standards"
+    },
+    {
+      "title": "壓力與能量密度 2026-12-03",
+      "url": "https://www.nature.com/articles/s42004-026-02293-z"
+    },
+    {
+      "title": "跨實驗室重現性研究",
+      "url": "https://www.nature.com/articles/s41560-024-01634-3"
+    },
+    {
+      "title": "QuantumScape FAQ",
+      "url": "https://www.quantumscape.com/faqs"
+    },
+    {
+      "title": "QuantumScape SEC 10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811414/000119312526430428/qs-20260930.htm"
+    },
+    {
+      "title": "Osprey 2026-11-11",
+      "url": "https://www.quantumscape.com/blog/osprey-the-open-solid-state-platform"
+    },
+    {
+      "title": "SMM 2026-12-21",
+      "url": "https://news.metal.com/newscontent/DFPB2TZL2PEFVMRCXVEFQ462A5KIUJ6HFPB3N5Y-2026-solid-state-battery-review-quiet-shifts-underway-in-overseas-capacity-smm-analysis"
+    }
+  ]
+}
